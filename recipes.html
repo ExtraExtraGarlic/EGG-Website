@@ -2,460 +2,65 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Recipes — Extra Extra Garlic</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>All recipes | Extra Extra Garlic</title>
+<meta name="description" content="Every recipe on Extra Extra Garlic: meals, sides and sauces, pizza and desserts. Search by name or ingredient.">
+<link rel="canonical" href="https://extraextragarlic.com/recipes.html">
+<meta name="theme-color" content="#1F3D31">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Extra Garlic">
+<meta property="og:title" content="All recipes | Extra Extra Garlic">
+<meta property="og:description" content="Every recipe on Extra Extra Garlic: meals, sides and sauces, pizza and desserts. Search by name or ingredient.">
+<meta property="og:url" content="https://extraextragarlic.com/recipes.html">
+<meta property="og:image" content="https://extraextragarlic.com/images/og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Peeled garlic cloves on a yellow background under the words Extra Extra Garlic">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="All recipes | Extra Extra Garlic">
+<meta name="twitter:description" content="Every recipe on Extra Extra Garlic: meals, sides and sauces, pizza and desserts. Search by name or ingredient.">
+<meta name="twitter:image" content="https://extraextragarlic.com/images/og-preview.jpg">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-:root {
-  --yellow: #ECC666;
-  --cream: #FAF3DC;
-  --brown: #1E1408;
-  --garlic: #A0622A;
-  --text-muted: rgba(30,20,8,0.5);
-}
-
-/* A–Z LIST STYLES */
-.az-section {
-  padding: 0 0 80px;
-}
-.az-letter-head {
-  font-family: 'Playfair Display', serif;
-  font-size: 2rem; font-weight: 900;
-  color: var(--garlic);
-  background: var(--cream);
-  padding: 20px 0 10px;
-  border-bottom: 2px solid rgba(160,98,42,0.18);
-  margin-bottom: 4px;
-  letter-spacing: -1px;
-}
-.az-row {
-  display: block;
-  padding: 12px 0;
-  border-bottom: 1px solid rgba(30,20,8,0.07);
-  text-decoration: none;
-  color: var(--brown);
-  background: var(--cream);
-  transition: padding-left 0.15s;
-  cursor: pointer;
-}
-.az-row:hover { padding-left: 6px; }
-.az-row:hover .az-name { color: var(--garlic); }
-.az-name {
-  font-family: 'Playfair Display', serif;
-  font-size: 1rem; font-weight: 700;
-  color: var(--brown);
-  transition: color 0.15s;
-  line-height: 1.2;
-}
-.az-desc {
-  font-size: 0.72rem; font-weight: 400;
-  color: var(--text-muted);
-  margin-top: 3px;
-  line-height: 1.45;
-}
-
-body {
-  font-family: 'DM Sans', sans-serif;
-  background: var(--yellow);
-  color: var(--brown);
-  overflow-x: hidden;
-}
-
-/* NAV */
-nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  padding: 0 32px; height: 64px;
-  display: flex; align-items: center; justify-content: space-between;
-  background: var(--yellow);
-  border-bottom: 1.5px solid rgba(30,20,8,0.1);
-}
-
-.nav-logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.1rem; font-weight: 900;
-  color: var(--brown); text-decoration: none;
-  line-height: 1.1;
-}
-
-.nav-logo span {
-  display: block;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.52rem; font-weight: 500;
-  letter-spacing: 3px; text-transform: uppercase;
-  color: var(--garlic); margin-top: 2px;
-}
-
-.nav-back {
-  font-size: 0.75rem; font-weight: 600;
-  letter-spacing: 1.5px; text-transform: uppercase;
-  color: var(--brown); text-decoration: none;
-  display: flex; align-items: center; gap: 6px;
-  opacity: 0.6; transition: opacity 0.2s;
-}
-.nav-back:hover { opacity: 1; }
-
-/* HEADER */
-.page-header {
-  padding: 120px 48px 48px;
-  max-width: 1100px; margin: 0 auto;
-  display: flex; align-items: flex-end; justify-content: space-between;
-  gap: 24px;
-}
-
-.page-header h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(3rem, 8vw, 6rem);
-  font-weight: 900; line-height: 0.95;
-  color: var(--brown);
-}
-
-.page-header h1 em {
-  font-style: italic; color: var(--garlic);
-}
-
-.header-count {
-  font-size: 0.7rem; font-weight: 600;
-  letter-spacing: 3px; text-transform: uppercase;
-  color: var(--text-muted); white-space: nowrap;
-  padding-bottom: 12px;
-}
-
-/* STICKY TAB BAR */
-.tab-bar {
-  position: sticky; top: 64px; z-index: 50;
-  background: var(--yellow);
-  border-bottom: 2px solid rgba(30,20,8,0.12);
-  padding: 0 48px;
-  display: flex; gap: 0;
-  overflow-x: auto; scrollbar-width: none;
-}
-.tab-bar::-webkit-scrollbar { display: none; }
-
-.tab-btn {
-  padding: 16px 20px;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.72rem; font-weight: 600;
-  letter-spacing: 2px; text-transform: uppercase;
-  color: rgba(30,20,8,0.4);
-  background: none; border: none;
-  border-bottom: 2.5px solid transparent;
-  margin-bottom: -2px;
-  cursor: pointer; white-space: nowrap;
-  transition: color 0.15s, border-color 0.15s;
-}
-.tab-btn:hover { color: var(--brown); }
-.tab-btn.active { color: var(--brown); border-bottom-color: var(--garlic); }
-
-/* SEARCH */
-.search-wrap {
-  padding: 20px 48px 0;
-  max-width: 1100px; margin: 0 auto;
-  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
-}
-
-.search-box {
-  position: relative; flex: 1; min-width: 200px; max-width: 420px;
-}
-.search-icon {
-  position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
-  font-size: 0.9rem; opacity: 0.45; pointer-events: none;
-}
-.search-input {
-  width: 100%;
-  padding: 12px 20px 12px 40px;
-  background: rgba(30,20,8,0.07);
-  border: 1.5px solid rgba(30,20,8,0.12);
-  border-radius: 100px;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.88rem; color: var(--brown);
-  outline: none;
-  transition: border-color 0.2s;
-  box-sizing: border-box;
-}
-.search-input::placeholder { color: var(--text-muted); }
-.search-input:focus { border-color: var(--garlic); }
-.search-clear {
-  position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
-  background: none; border: none; cursor: pointer;
-  font-size: 1rem; color: var(--text-muted); line-height: 1;
-  display: none; padding: 2px 4px;
-}
-.search-clear.visible { display: block; }
-
-.filter-chips {
-  display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
-}
-.filter-chip {
-  padding: 8px 16px;
-  border: 1.5px solid rgba(30,20,8,0.15);
-  border-radius: 100px;
-  background: transparent;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.75rem; font-weight: 600;
-  letter-spacing: 0.5px;
-  color: var(--text-muted);
-  cursor: pointer; transition: all 0.15s;
-  white-space: nowrap;
-}
-.filter-chip:hover { border-color: var(--garlic); color: var(--brown); }
-.filter-chip.active {
-  background: var(--garlic); border-color: var(--garlic);
-  color: var(--cream);
-}
-.filter-chip.active:hover { opacity: 0.85; }
-
-.search-results-bar {
-  max-width: 1100px; margin: 0 auto;
-  padding: 10px 48px 0;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.75rem; color: var(--text-muted);
-  display: none;
-}
-.search-results-bar.visible { display: block; }
-
-/* search mode: flat list of all matching rows */
-.search-results-section { display: none; }
-.search-results-section.active { display: block; }
-.rr-cat-badge {
-  font-size: 0.65rem; font-weight: 700; letter-spacing: 1px;
-  text-transform: uppercase; color: var(--garlic);
-  background: rgba(160,98,42,0.1);
-  padding: 2px 8px; border-radius: 100px;
-  margin-left: auto; margin-right: 8px;
-  white-space: nowrap;
-}
-
-/* RECIPE SECTIONS */
-.recipes-wrap {
-  max-width: 1100px; margin: 0 auto;
-  padding: 0 48px 80px;
-}
-
-.recipe-section { display: none; }
-.recipe-section.active { display: block; }
-
-.section-label {
-  font-family: 'Playfair Display', serif;
-  font-size: 2rem; font-weight: 900;
-  color: var(--brown);
-  padding: 32px 0 16px;
-  border-bottom: 2px solid rgba(30,20,8,0.1);
-  margin-bottom: 8px;
-  display: flex; align-items: baseline; justify-content: space-between;
-}
-
-.section-label span {
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.65rem; font-weight: 600;
-  letter-spacing: 3px; text-transform: uppercase;
-  color: var(--text-muted);
-}
-
-/* RECIPE ROWS */
-.recipe-row {
-  display: flex; align-items: center; gap: 20px;
-  padding: 18px 0;
-  border-bottom: 1px solid rgba(30,20,8,0.07);
-  text-decoration: none; color: var(--brown);
-  transition: background 0.15s;
-  cursor: pointer;
-}
-
-.recipe-row:hover .rr-name { color: var(--garlic); }
-.recipe-row:hover .rr-arrow { transform: translateX(6px); color: var(--garlic); }
-
-.rr-num {
-  font-size: 0.6rem; font-weight: 600;
-  letter-spacing: 2px; color: var(--text-muted);
-  min-width: 28px;
-}
-
-.rr-name {
-  flex: 1;
-  font-family: 'Playfair Display', serif;
-  font-size: 1.1rem; font-weight: 700;
-  color: var(--brown);
-  transition: color 0.15s;
-}
-
-.rr-meta {
-  font-size: 0.68rem; font-weight: 500;
-  letter-spacing: 1.5px; text-transform: uppercase;
-  color: var(--text-muted);
-  text-align: right;
-}
-
-.rr-arrow {
-  font-size: 0.9rem; color: rgba(30,20,8,0.25);
-  transition: transform 0.2s, color 0.15s;
-  flex-shrink: 0;
-}
-
-/* ALL view shows all sections stacked */
-#section-all .section-label { margin-top: 40px; }
-#section-all .section-label:first-child { margin-top: 0; }
-
-/* No results */
-.no-results {
-  padding: 48px 0;
-  font-size: 1rem; color: var(--text-muted);
-  text-align: center; display: none;
-}
-
-/* EXPAND PANEL */
-.expand-panel {
-  display: none;
-  background: rgba(30,20,8,0.04);
-  border-bottom: 1px solid rgba(30,20,8,0.07);
-  padding: 0;
-  overflow: hidden;
-}
-.expand-panel.open {
-  display: block;
-  animation: panelIn 0.18s ease;
-}
-@keyframes panelIn {
-  from { opacity: 0; transform: translateY(-6px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-.expand-inner {
-  padding: 20px 48px 24px;
-  max-width: 760px;
-}
-.expand-coming {
-  font-size: 0.82rem; font-weight: 500;
-  color: var(--text-muted);
-  font-style: italic;
-  padding: 16px 0 8px;
-}
-.expand-link {
-  display: inline-flex; align-items: center; gap: 8px;
-  margin-top: 16px;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.75rem; font-weight: 700;
-  letter-spacing: 1.5px; text-transform: uppercase;
-  color: var(--garlic); text-decoration: none;
-  border-bottom: 1.5px solid var(--garlic);
-  padding-bottom: 2px;
-  transition: opacity 0.15s;
-}
-.expand-link:hover { opacity: 0.7; }
-/* Inline recipe iframe */
-.recipe-iframe {
-  display: block; width: 100%; border: none;
-  min-height: 600px;
-}
-
-/* row open state */
-.recipe-row.expanded .rr-arrow { transform: rotate(90deg); color: var(--garlic); }
-.recipe-row.expanded .rr-name { color: var(--garlic); }
-
-/* FOOTER */
-footer {
-  background: var(--brown);
-  padding: 40px 48px;
-  text-align: center;
-}
-.footer-copy {
-  font-size: 0.75rem; color: rgba(250,243,220,0.3);
-}
-
-/* RESPONSIVE */
-@media (max-width: 700px) {
-  /* Nav */
-  nav { padding: 0 16px; }
-  .nav-logo { font-size: 0.95rem; }
-
-  /* Page header */
-  .page-header {
-    padding: 88px 16px 24px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-  }
-  .page-header h1 { font-size: clamp(2.5rem, 14vw, 4rem); }
-  .header-count { padding-bottom: 0; font-size: 0.65rem; }
-
-  /* Tab bar */
-  .tab-bar { padding: 0 16px; }
-  .tab-btn { padding: 14px 14px; font-size: 0.65rem; letter-spacing: 1.5px; }
-
-  /* Search */
-  .search-wrap {
-    padding: 16px 16px 0;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 10px;
-  }
-  .search-box { max-width: 100%; }
-  .filter-chips { gap: 6px; }
-  .filter-chip { padding: 7px 12px; font-size: 0.7rem; }
-  .search-results-bar { padding: 8px 16px 0; }
-
-  /* Recipe rows */
-  .recipes-wrap { padding: 0 16px 60px; }
-  .search-results-section.active { padding: 0 16px; }
-  .rr-meta { display: none; }
-  .rr-num { min-width: 22px; font-size: 0.55rem; }
-  .rr-name { font-size: 1rem; }
-  .recipe-row { padding: 15px 0; gap: 12px; }
-  .section-label { font-size: 1.6rem; padding: 24px 0 12px; }
-
-  /* A-Z section */
-  .az-letter-head { font-size: 1.6rem; }
-  .az-name { font-size: 0.95rem; }
-
-  /* Footer */
-  footer { padding: 32px 16px; }
-
-  /* Expand panel */
-  .expand-inner { padding: 16px 16px 20px; }
-  .recipe-iframe { min-height: 500px; }
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/egg.css">
+<link rel="stylesheet" href="css/list.css">
 </head>
 <body>
 
-<nav>
-  <a href="index.html" class="nav-logo">
-    Extra Extra Garlic
-    <span>Good Food. No Boring Bites.</span>
-  </a>
-  <a href="index.html" class="nav-back">← Home</a>
-</nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-nav on-tomato">
+  <a class="brand" href="index.html">Extra Extra Garlic</a>
+  <nav aria-label="Main"><ul>
+    <li><a class="l" href="recipes.html" aria-current="page">Recipes</a></li>
+    <li><a class="l" href="recipes.html#full_meals">Meals</a></li>
+    <li><a class="l" href="recipes.html#desserts">Desserts</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<div class="page-head g-tomato on-dark"><div class="page-head-in">
+  <h1>Recipes</h1>
+  <div class="header-count" id="recipeCount">143 recipes</div>
+</div></div>
 
-<div class="page-header">
-  <h1>The<br><em>Recipe</em><br>Vault</h1>
-  <div class="header-count" id="recipeCount">101 Recipes</div>
-</div>
-
-<!-- STICKY TABS -->
-<div class="tab-bar">
+<div class="tab-bar" role="tablist" aria-label="Recipe categories">
   <button class="tab-btn active" onclick="showTab('all')">All</button>
-  <button class="tab-btn" onclick="showTab('full_meals')">Full Meals · 80</button>
-  <button class="tab-btn" onclick="showTab('sides')">Sides &amp; Sauces · 28</button>
-  <button class="tab-btn" onclick="showTab('pizza')">Pizza · 1</button>
-  <button class="tab-btn" onclick="showTab('desserts')">Desserts &amp; Baking · 35</button>
-  <button class="tab-btn" onclick="showTab('az')">A–Z Index</button>
+  <button class="tab-btn" onclick="showTab('full_meals')">Meals</button>
+  <button class="tab-btn" onclick="showTab('sides')">Sides &amp; sauces</button>
+  <button class="tab-btn" onclick="showTab('pizza')">Pizza</button>
+  <button class="tab-btn" onclick="showTab('desserts')">Desserts</button>
+  <button class="tab-btn" onclick="showTab('az')">A&ndash;Z</button>
 </div>
 
-<!-- SEARCH + FILTER -->
 <div class="search-wrap">
   <div class="search-box">
-    <span class="search-icon">🔍</span>
-    <input class="search-input" type="text" placeholder="Search recipes or keywords…" id="searchInput" oninput="handleSearch(this.value)" autocomplete="off">
-    <button class="search-clear" id="searchClear" onclick="clearSearch()" aria-label="Clear search">✕</button>
-  </div>
-  <div class="filter-chips" id="filterChips">
-    <button class="filter-chip active" data-filter="all" onclick="setFilter('all', this)">All</button>
-    <button class="filter-chip" data-filter="full_meals" onclick="setFilter('full_meals', this)">Full Meals</button>
-    <button class="filter-chip" data-filter="sides" onclick="setFilter('sides', this)">Sides &amp; Sauces</button>
-    <button class="filter-chip" data-filter="pizza" onclick="setFilter('pizza', this)">Pizza</button>
-    <button class="filter-chip" data-filter="desserts" onclick="setFilter('desserts', this)">Desserts &amp; Baking</button>
+    <span class="search-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg></span>
+    <input class="search-input" type="search" placeholder="Search recipes" id="searchInput" aria-label="Search recipes" oninput="handleSearch(this.value)" autocomplete="off">
+    <button class="search-clear" id="searchClear" onclick="clearSearch()" aria-label="Clear search"><svg width="16" height="16" viewBox="0 0 14 14" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"/></svg></button>
   </div>
 </div>
 <div class="search-results-bar" id="searchResultsBar"></div>
@@ -476,868 +81,880 @@ footer {
       <span class="rr-num">01</span>
       <span class="rr-name">BBQ Grilled Chicken</span>
       <span class="rr-meta">Chicken · BBQ</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="blackpepperchicken" onclick="toggleExpand(this)">
       <span class="rr-num">02</span>
       <span class="rr-name">Black Pepper Chicken</span>
       <span class="rr-meta">Chicken · Chinese</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="bolognese" onclick="toggleExpand(this)">
       <span class="rr-num">03</span>
       <span class="rr-name">Bolognese</span>
       <span class="rr-meta">Beef & Pork · Pasta</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="buffalo-chickpea-salad" onclick="toggleExpand(this)">
       <span class="rr-num">04</span>
       <span class="rr-name">Buffalo Chicken & Chickpea Salad</span>
       <span class="rr-meta">Salad · High Protein</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="butterchicken" onclick="toggleExpand(this)">
       <span class="rr-num">05</span>
       <span class="rr-name">Butter Chicken</span>
       <span class="rr-meta">Chicken · Indian</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="carnitas" onclick="toggleExpand(this)">
       <span class="rr-num">06</span>
       <span class="rr-name">Carnitas</span>
       <span class="rr-meta">Pork · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="frijoles" onclick="toggleExpand(this)">
       <span class="rr-num">07</span>
       <span class="rr-name">Cheesy Frijoles Charros</span>
       <span class="rr-meta">Chicken · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="cheesy-black-beans" onclick="toggleExpand(this)">
-      <span class="rr-num">07b</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="cheesy-black-beans" onclick="toggleExpand(this)">
+      <span class="rr-num">08</span>
       <span class="rr-name">Cheesy Black Beans</span>
       <span class="rr-meta">Beans · Tex-Mex</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="creamy-black-beans" onclick="toggleExpand(this)">
-      <span class="rr-num">07c</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="creamy-black-beans" onclick="toggleExpand(this)">
+      <span class="rr-num">09</span>
       <span class="rr-name">Creamy Black Beans</span>
       <span class="rr-meta">Beans · Tex-Mex</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="chipotle-black-beans" onclick="toggleExpand(this)">
-      <span class="rr-num">07d</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="chipotle-black-beans" onclick="toggleExpand(this)">
+      <span class="rr-num">10</span>
       <span class="rr-name">Chipotle Black Beans</span>
-      <span class="rr-meta">Beans · Chipotle Dupe</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-meta">Beans · Burrito Bowl Style</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="egg-chicken-salad" onclick="toggleExpand(this)">
-      <span class="rr-num">07e</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="egg-chicken-salad" onclick="toggleExpand(this)">
+      <span class="rr-num">11</span>
       <span class="rr-name">Egg Chicken Salad</span>
       <span class="rr-meta">High Protein · Meal Prep</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="buttermilk-pancakes" onclick="toggleExpand(this)">
-      <span class="rr-num">07f</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="buttermilk-pancakes" onclick="toggleExpand(this)">
+      <span class="rr-num">12</span>
       <span class="rr-name">Buttermilk Pancakes</span>
       <span class="rr-meta">Breakfast · Easy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chicken-burritos" onclick="toggleExpand(this)">
-      <span class="rr-num">08</span>
+      <span class="rr-num">13</span>
       <span class="rr-name">Chicken Burritos</span>
       <span class="rr-meta">Chicken · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="enchiladas" onclick="toggleExpand(this)">
-      <span class="rr-num">09</span>
+      <span class="rr-num">14</span>
       <span class="rr-name">Chicken Enchiladas Verdes</span>
       <span class="rr-meta">Chicken · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="gyros" onclick="toggleExpand(this)">
-      <span class="rr-num">10</span>
+      <span class="rr-num">15</span>
       <span class="rr-name">Chicken Gyros</span>
       <span class="rr-meta">Chicken · Greek</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chicken-marsala" onclick="toggleExpand(this)">
-      <span class="rr-num">11</span>
+      <span class="rr-num">16</span>
       <span class="rr-name">Chicken Marsala</span>
       <span class="rr-meta">Chicken · Italian-American</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="shawarma" onclick="toggleExpand(this)">
-      <span class="rr-num">12</span>
+      <span class="rr-num">17</span>
       <span class="rr-name">Chicken Shawarma</span>
       <span class="rr-meta">Chicken · Middle Eastern</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chuck-sandwich" onclick="toggleExpand(this)">
-      <span class="rr-num">13</span>
+      <span class="rr-num">18</span>
       <span class="rr-name">Chuck Roast Sandwich</span>
       <span class="rr-meta">Beef · Sandwich</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="coconut-lime-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">14</span>
+      <span class="rr-num">19</span>
       <span class="rr-name">Coconut Lime Cilantro Grilled Chicken</span>
       <span class="rr-meta">Chicken · Thai-Inspired</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="creamy-garlic-chicken-pasta" onclick="toggleExpand(this)">
-      <span class="rr-num">15</span>
+      <span class="rr-num">20</span>
       <span class="rr-name">Creamy Garlic Chicken Pasta</span>
       <span class="rr-meta">Chicken · Pasta · 30 min</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="crockpot-meatballs" onclick="toggleExpand(this)">
-      <span class="rr-num">16</span>
+      <span class="rr-num">21</span>
       <span class="rr-name">Crockpot Alfredo Meatballs</span>
       <span class="rr-meta">Beef · Crockpot</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="moros" onclick="toggleExpand(this)">
-      <span class="rr-num">17</span>
+      <span class="rr-num">22</span>
       <span class="rr-name">Cuban Black Beans & Rice</span>
       <span class="rr-meta">Rice · Cuban</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pork-adobo" onclick="toggleExpand(this)">
-      <span class="rr-num">18</span>
+      <span class="rr-num">23</span>
       <span class="rr-name">Filipino Pork Adobo</span>
       <span class="rr-meta">Pork · Filipino</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="french-chicken-casserole" onclick="toggleExpand(this)">
-      <span class="rr-num">19</span>
+      <span class="rr-num">24</span>
       <span class="rr-name">French Chicken Casserole</span>
       <span class="rr-meta">Chicken · French · Casserole</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="greekyogurt" onclick="toggleExpand(this)">
-      <span class="rr-num">20</span>
+      <span class="rr-num">25</span>
       <span class="rr-name">Greek Yogurt Chicken Wrap</span>
       <span class="rr-meta">Chicken · Greek</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="green-chili-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">21</span>
+      <span class="rr-num">26</span>
       <span class="rr-name">Green Chili Chicken Dip</span>
       <span class="rr-meta">Chicken · Dip</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="harissa-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">22</span>
+      <span class="rr-num">27</span>
       <span class="rr-name">Harissa Chicken</span>
       <span class="rr-meta">Chicken · North African</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jamaican-brown-stew-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">23</span>
+      <span class="rr-num">28</span>
       <span class="rr-name">Jamaican Brown Stew Chicken</span>
       <span class="rr-meta">Chicken · Jamaican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jamaican-chicken-stew" onclick="toggleExpand(this)">
-      <span class="rr-num">23b</span>
+      <span class="rr-num">29</span>
       <span class="rr-name">Jamaican Chicken Stew</span>
       <span class="rr-meta">Chicken · Jamaican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jerkchicken" onclick="toggleExpand(this)">
-      <span class="rr-num">24</span>
+      <span class="rr-num">30</span>
       <span class="rr-name">Jamaican Jerk Chicken</span>
       <span class="rr-meta">Chicken · Caribbean</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jamaican-rice-peas" onclick="toggleExpand(this)">
-      <span class="rr-num">25</span>
+      <span class="rr-num">31</span>
       <span class="rr-name">Jamaican Rice & Peas</span>
       <span class="rr-meta">Rice · Jamaican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="korean-braised-short-ribs" onclick="toggleExpand(this)">
-      <span class="rr-num">26</span>
+      <span class="rr-num">32</span>
       <span class="rr-name">Korean Braised Short Ribs</span>
       <span class="rr-meta">Beef · Korean · Braised</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="korean-fried-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">27</span>
+      <span class="rr-num">33</span>
       <span class="rr-name">Korean Fried Chicken</span>
       <span class="rr-meta">Chicken · Korean · Fried</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="koreanporkbowl" onclick="toggleExpand(this)">
-      <span class="rr-num">28</span>
+      <span class="rr-num">34</span>
       <span class="rr-name">Korean Pork Bowl</span>
       <span class="rr-meta">Pork · Korean</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="kung-pao-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">29</span>
+      <span class="rr-num">35</span>
       <span class="rr-name">Kung Pao Chicken</span>
       <span class="rr-meta">Chicken · Chinese · Stir-Fry</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="la-galbi" onclick="toggleExpand(this)">
-      <span class="rr-num">30</span>
+      <span class="rr-num">36</span>
       <span class="rr-name">LA Galbi (Korean BBQ Short Ribs)</span>
       <span class="rr-meta">Beef · Korean BBQ</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="lemongrassbeef" onclick="toggleExpand(this)">
-      <span class="rr-num">31</span>
+      <span class="rr-num">37</span>
       <span class="rr-name">Lemongrass Beef Stir-Fry</span>
       <span class="rr-meta">Beef · Asian</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="lemongrass-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">32</span>
+      <span class="rr-num">38</span>
       <span class="rr-name">Lemongrass Chicken</span>
       <span class="rr-meta">Chicken · Vietnamese</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="mac-and-cheese" onclick="toggleExpand(this)">
-      <span class="rr-num">33</span>
+      <span class="rr-num">39</span>
       <span class="rr-name">Mac & Cheese (Crew Mods)</span>
       <span class="rr-meta">Pasta · Mac & Cheese</span>
-      <span class="rr-arrow">→</span>
-    </div>
-    <div class="recipe-row" data-cat="full_meals" data-slug="yellowrice" onclick="toggleExpand(this)">
-      <span class="rr-num">34</span>
-      <span class="rr-name">Mediterranean Yellow Rice</span>
-      <span class="rr-meta">Rice · Mediterranean</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="mexicanbowl" onclick="toggleExpand(this)">
-      <span class="rr-num">35</span>
+      <span class="rr-num">40</span>
       <span class="rr-name">Mexican Bowl</span>
       <span class="rr-meta">Bowl · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="halal-cart-bowl" onclick="toggleExpand(this)">
-      <span class="rr-num">35b</span>
+      <span class="rr-num">41</span>
       <span class="rr-name">Halal Cart Chicken Bowl</span>
       <span class="rr-meta">Bowl · NYC Dupe</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="moo-shu-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">36</span>
+      <span class="rr-num">42</span>
       <span class="rr-name">Moo Shu Chicken</span>
       <span class="rr-meta">Chicken · Chinese · Stir-Fry</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jollof-rice" onclick="toggleExpand(this)">
-      <span class="rr-num">37</span>
+      <span class="rr-num">43</span>
       <span class="rr-name">Nigerian Jollof Rice</span>
       <span class="rr-meta">Rice · West African</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="padthai" onclick="toggleExpand(this)">
-      <span class="rr-num">38</span>
+      <span class="rr-num">44</span>
       <span class="rr-name">Pad Thai</span>
       <span class="rr-meta">Noodles · Thai</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pesto-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">39b</span>
+      <span class="rr-num">45</span>
       <span class="rr-name">Pesto Chicken Pasta</span>
       <span class="rr-meta">Pasta · 30 Minutes</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="penne" onclick="toggleExpand(this)">
-      <span class="rr-num">40</span>
+      <span class="rr-num">46</span>
       <span class="rr-name">Penne Vodka</span>
       <span class="rr-meta">Pasta · Italian-American</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="potroast" onclick="toggleExpand(this)">
-      <span class="rr-num">41</span>
+      <span class="rr-num">47</span>
       <span class="rr-name">Perfect Pot Roast</span>
       <span class="rr-meta">Beef · Comfort</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pestochicken" onclick="toggleExpand(this)">
-      <span class="rr-num">42</span>
+      <span class="rr-num">48</span>
       <span class="rr-name">Pesto Chicken & Broccoli</span>
       <span class="rr-meta">Chicken · One Pan</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pork-chile-verde" onclick="toggleExpand(this)">
-      <span class="rr-num">43</span>
+      <span class="rr-num">49</span>
       <span class="rr-name">Pork Chile Verde</span>
       <span class="rr-meta">Pork · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="costco-bowl" onclick="toggleExpand(this)">
-      <span class="rr-num">44</span>
+      <span class="rr-num">50</span>
       <span class="rr-name">Rotisserie Chicken Bowl</span>
       <span class="rr-meta">Bowl · Leftover Meal</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="short-rib-ragu" onclick="toggleExpand(this)">
-      <span class="rr-num">45</span>
+      <span class="rr-num">51</span>
       <span class="rr-name">Short Rib Ragù Pasta</span>
       <span class="rr-meta">Beef · Pasta</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="shredded-beef-tacos" onclick="toggleExpand(this)">
-      <span class="rr-num">46</span>
+      <span class="rr-num">52</span>
       <span class="rr-name">Shredded Beef Tacos</span>
       <span class="rr-meta">Beef · Tacos · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chipotle-barbacoa" onclick="toggleExpand(this)">
-      <span class="rr-num">47</span>
+      <span class="rr-num">53</span>
       <span class="rr-name">Slow Cooker Barbacoa</span>
       <span class="rr-meta">Beef · Mexican · Slow Cooker</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="smashburger" onclick="toggleExpand(this)">
-      <span class="rr-num">48</span>
+      <span class="rr-num">54</span>
       <span class="rr-name">Smash Burger</span>
       <span class="rr-meta">Beef · Burger</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="xlb" onclick="toggleExpand(this)">
-      <span class="rr-num">49</span>
+      <span class="rr-num">55</span>
       <span class="rr-name">Soup Dumplings (Xiao Long Bao)</span>
       <span class="rr-meta">Dumplings · Chinese</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
+    </div>
+    <div class="recipe-row" data-cat="full_meals" data-slug="spicy-coconut-curry-chicken-rice-bowl" onclick="toggleExpand(this)">
+      <span class="rr-num">56</span>
+      <span class="rr-name">Spicy Coconut Curry Chicken Rice Bowl</span>
+      <span class="rr-meta">Chicken · Coconut Curry</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="spicy-vodka-pasta" onclick="toggleExpand(this)">
-      <span class="rr-num">50</span>
+      <span class="rr-num">57</span>
       <span class="rr-name">Spicy Vodka Pasta</span>
       <span class="rr-meta">Pasta · Spicy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="texas-pulled-pork" onclick="toggleExpand(this)">
-      <span class="rr-num">51</span>
+      <span class="rr-num">58</span>
       <span class="rr-name">Texas Smoked Pulled Pork</span>
       <span class="rr-meta">Pork · Smoker</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="turmeric-rice-combo" onclick="toggleExpand(this)">
-      <span class="rr-num">52</span>
+      <span class="rr-num">59</span>
       <span class="rr-name">Turmeric Rice + Brazilian Beans + SW Salad</span>
       <span class="rr-meta">Bowl · Three-Component Meal</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="tuscan-chicken-pasta" onclick="toggleExpand(this)">
-      <span class="rr-num">53</span>
+      <span class="rr-num">60</span>
       <span class="rr-name">Tuscan Chicken Pasta</span>
       <span class="rr-meta">Chicken · Pasta · Tuscan</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="white-chicken-chili" onclick="toggleExpand(this)">
-      <span class="rr-num">54</span>
+      <span class="rr-num">61</span>
       <span class="rr-name">White Chicken Chili</span>
       <span class="rr-meta">Chicken · Chili</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="zuppatoscana" onclick="toggleExpand(this)">
-      <span class="rr-num">55</span>
+      <span class="rr-num">62</span>
       <span class="rr-name">Zuppa Toscana</span>
       <span class="rr-meta">Soup · Italian-American</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="short-rib-lasagna" onclick="toggleExpand(this)">
-      <span class="rr-num">56</span>
+      <span class="rr-num">63</span>
       <span class="rr-name">Short Rib Lasagna</span>
       <span class="rr-meta">Pasta · Beef · Weekend Project</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chicken-vindaloo" onclick="toggleExpand(this)">
-      <span class="rr-num">57</span>
+      <span class="rr-num">64</span>
       <span class="rr-name">Chicken Vindaloo (Easy)</span>
       <span class="rr-meta">Indian · Chicken · Spicy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jalapeno-crack-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">58</span>
+      <span class="rr-num">65</span>
       <span class="rr-name">Crockpot Jalapeño Crack Chicken Sandwiches</span>
       <span class="rr-meta">Slow Cooker · Chicken · Sandwich</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-        <div class="recipe-row" data-cat="full_meals" data-slug="beef-birria" onclick="toggleExpand(this)">
-      <span class="rr-num">61</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="beef-birria" onclick="toggleExpand(this)">
+      <span class="rr-num">66</span>
       <span class="rr-name">Beef Birria</span>
       <span class="rr-meta">Mexican · Braise · Tacos</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="carne-guisada-crockpot" onclick="toggleExpand(this)">
-      <span class="rr-num">62</span>
+      <span class="rr-num">67</span>
       <span class="rr-name">Carne Guisada (Crockpot)</span>
       <span class="rr-meta">Tex-Mex · Crockpot · Easy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="carne-guisada-stovetop" onclick="toggleExpand(this)">
-      <span class="rr-num">63</span>
+      <span class="rr-num">68</span>
       <span class="rr-name">Carne Guisada (Stovetop)</span>
       <span class="rr-meta">Tex-Mex · Stovetop · Chile Sauce</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="caramelized-onion-chicken-pasta" onclick="toggleExpand(this)">
-      <span class="rr-num">64</span>
+      <span class="rr-num">69</span>
       <span class="rr-name">Caramelized Onion &amp; Garlic Chicken Pasta</span>
       <span class="rr-meta">Pasta · Oven-Roasted · One Pan</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chicken-chili-verde" onclick="toggleExpand(this)">
-      <span class="rr-num">65</span>
+      <span class="rr-num">70</span>
       <span class="rr-name">Chicken Chili Verde</span>
       <span class="rr-meta">Mexican · Braise · Green Chile</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chicken-pad-see-ew" onclick="toggleExpand(this)">
-      <span class="rr-num">66</span>
+      <span class="rr-num">71</span>
       <span class="rr-name">Chicken Pad See Ew</span>
       <span class="rr-meta">Thai · Noodles · Wok</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="crispy-beef-stir-fry" onclick="toggleExpand(this)">
-      <span class="rr-num">67</span>
+      <span class="rr-num">72</span>
       <span class="rr-name">Crispy Beef Stir Fry</span>
       <span class="rr-meta">Chinese-Inspired · Wok · Stir Fry</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="crockpot-pollo-guisado" onclick="toggleExpand(this)">
-      <span class="rr-num">68</span>
+      <span class="rr-num">73</span>
       <span class="rr-name">Crockpot Pollo Guisado</span>
       <span class="rr-meta">Latin · Crockpot · Sofrito</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="lemongrass-chicken-carrot-salad" onclick="toggleExpand(this)">
-      <span class="rr-num">69</span>
+      <span class="rr-num">74</span>
       <span class="rr-name">Lemongrass Chicken &amp; Shredded Carrot Salad</span>
       <span class="rr-meta">Southeast Asian · Salad · Meal Prep</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="lomo-saltado" onclick="toggleExpand(this)">
-      <span class="rr-num">70</span>
+      <span class="rr-num">75</span>
       <span class="rr-name">Lomo Saltado</span>
       <span class="rr-meta">Peruvian · Stir Fry · Wok</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pad-kee-mao" onclick="toggleExpand(this)">
-      <span class="rr-num">71</span>
+      <span class="rr-num">76</span>
       <span class="rr-name">Pad Kee Mao (Thai Drunken Noodles)</span>
       <span class="rr-meta">Thai · Noodles · Wok</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pepper-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">72</span>
+      <span class="rr-num">77</span>
       <span class="rr-name">Pepper Chicken</span>
       <span class="rr-meta">Indian-Inspired · Stir Fry · Bold</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="peruvian-chicken-coconut-rice" onclick="toggleExpand(this)">
-      <span class="rr-num">73</span>
+      <span class="rr-num">78</span>
       <span class="rr-name">Peruvian Chicken with Coconut Rice &amp; Ají Verde</span>
       <span class="rr-meta">Peruvian-Inspired · Grill · Big Batch</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="thai-basil-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">74</span>
+      <span class="rr-num">79</span>
       <span class="rr-name">Thai Basil Chicken (Pad Kra Pao)</span>
       <span class="rr-meta">Thai · Wok · 20 Minutes</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="shepherds-pie" onclick="toggleExpand(this)">
-      <span class="rr-num">75</span>
+      <span class="rr-num">80</span>
       <span class="rr-name">Shepherd's Pie</span>
       <span class="rr-meta">Crew Tested · Beef &amp; Comfort</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
 <div class="section-label">Sides &amp; Sauces <span>28 recipes · A–Z</span></div>
     <div class="recipe-row" data-cat="sides" data-slug="authentic-mexican-rice" onclick="toggleExpand(this)">
       <span class="rr-num">01</span>
       <span class="rr-name">Authentic Mexican Rice</span>
       <span class="rr-meta">Rice · Mexican · Side</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="avocadoeggrolls" onclick="toggleExpand(this)">
       <span class="rr-num">02</span>
       <span class="rr-name">Avocado Egg Rolls</span>
       <span class="rr-meta">Appetizer · Fried</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="slaw" onclick="toggleExpand(this)">
       <span class="rr-num">03</span>
       <span class="rr-name">Cabbage & Carrot Slaw</span>
       <span class="rr-meta">Slaw · Side Dish</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="charred-poblano-black-bean-salad" onclick="toggleExpand(this)">
       <span class="rr-num">04</span>
       <span class="rr-name">Charred Poblano Black Bean Salad</span>
       <span class="rr-meta">Salad · Beans</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="roastpotatoes" onclick="toggleExpand(this)">
       <span class="rr-num">05</span>
       <span class="rr-name">Crispy Roast Potatoes</span>
       <span class="rr-meta">Side · British</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="garlic-naan" onclick="toggleExpand(this)">
       <span class="rr-num">06</span>
       <span class="rr-name">Garlic Naan</span>
       <span class="rr-meta">Bread · Indian</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="greeksalad" onclick="toggleExpand(this)">
       <span class="rr-num">07</span>
       <span class="rr-name">Greek Salad</span>
       <span class="rr-meta">Salad · Greek</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="halal-garlic-sauce" onclick="toggleExpand(this)">
       <span class="rr-num">08</span>
       <span class="rr-name">Halal Cart Garlic Sauce</span>
       <span class="rr-meta">Sauce · Halal Cart Style</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="pitabread" onclick="toggleExpand(this)">
       <span class="rr-num">09</span>
       <span class="rr-name">Homemade Pita Bread</span>
       <span class="rr-meta">Bread · Mediterranean</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="ranch" onclick="toggleExpand(this)">
       <span class="rr-num">10</span>
       <span class="rr-name">Homemade Ranch</span>
       <span class="rr-meta">Dressing · Crew Recipe</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="yellowrice" onclick="toggleExpand(this)">
       <span class="rr-num">11</span>
       <span class="rr-name">Mediterranean Yellow Rice</span>
       <span class="rr-meta">Rice · Mediterranean</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="mexicanblackbeans" onclick="toggleExpand(this)">
       <span class="rr-num">12</span>
       <span class="rr-name">Mexican Black Beans</span>
       <span class="rr-meta">Beans · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="orangesauce" onclick="toggleExpand(this)">
       <span class="rr-num">13</span>
       <span class="rr-name">Orange Chicken Sauce</span>
       <span class="rr-meta">Sauce · Asian</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="pad-thai-sauce" onclick="toggleExpand(this)">
       <span class="rr-num">14</span>
       <span class="rr-name">Pad Thai Sauce (Standalone)</span>
       <span class="rr-meta">Sauce · Thai</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="vinaigrette" onclick="toggleExpand(this)">
       <span class="rr-num">15</span>
       <span class="rr-name">Parmesan Vinaigrette</span>
       <span class="rr-meta">Sauce · Dressing</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="alfredo" onclick="toggleExpand(this)">
       <span class="rr-num">16</span>
       <span class="rr-name">Simple Alfredo Sauce</span>
       <span class="rr-meta">Sauce · Italian</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="chipotlebeans" onclick="toggleExpand(this)">
       <span class="rr-num">17</span>
       <span class="rr-name">Smoky Black Beans</span>
       <span class="rr-meta">Beans · Copycat</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="sourdough-english-muffins" onclick="toggleExpand(this)">
       <span class="rr-num">18</span>
       <span class="rr-name">Sourdough English Muffins</span>
       <span class="rr-meta">Bread · Sourdough</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="texas-bbq-sauce" onclick="toggleExpand(this)">
       <span class="rr-num">19</span>
       <span class="rr-name">Texas BBQ Sauce</span>
       <span class="rr-meta">Sauce · Texas BBQ</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="cafe-rio-dressing" onclick="toggleExpand(this)">
+    <div class="recipe-row" data-cat="sides" data-slug="tomatillo-ranch-dressing" onclick="toggleExpand(this)">
       <span class="rr-num">20</span>
       <span class="rr-name">Tomatillo Ranch Dressing</span>
       <span class="rr-meta">Dressing · Sauce · Copycat</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="crew-bbq-sauce" onclick="toggleExpand(this)">
       <span class="rr-num">21</span>
       <span class="rr-name">Gold BBQ Sauce</span>
       <span class="rr-meta">Sauce · BBQ · Mustard-Based</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="salsa-de-rabano" onclick="toggleExpand(this)">
       <span class="rr-num">22</span>
       <span class="rr-name">Salsa de Rábano</span>
       <span class="rr-meta">Salsa · Mexican · Radish</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="italian-herb-sourdough-rolls" onclick="toggleExpand(this)">
       <span class="rr-num">23</span>
       <span class="rr-name">Italian Herb Sourdough Sub Rolls</span>
       <span class="rr-meta">Bread · Sourdough · Cheesy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
         <div class="recipe-row" data-cat="sides" data-slug="cinnamon-honey-butter" onclick="toggleExpand(this)">
       <span class="rr-num">24</span>
       <span class="rr-name">Cinnamon Honey Butter</span>
       <span class="rr-meta">Condiment · 5 Ingredients · No Cook</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="mustard-bbq-sauce" onclick="toggleExpand(this)">
       <span class="rr-num">25</span>
       <span class="rr-name">Mustard BBQ Sauce</span>
-      <span class="rr-meta">BBQ Sauce · Evan LeRoy · Mustard Base</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-meta">BBQ Sauce · Mustard Base</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="salsa-cascabel" onclick="toggleExpand(this)">
       <span class="rr-num">26</span>
       <span class="rr-name">Salsa de Chile Cascabel</span>
       <span class="rr-meta">Salsa · Comal · Cascabel Chile</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="salsa-roja" onclick="toggleExpand(this)">
       <span class="rr-num">27</span>
       <span class="rr-name">Salsa Roja (Chile de Árbol)</span>
       <span class="rr-meta">Salsa · Taquera · Chile de Arbol</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="torchys-queso" onclick="toggleExpand(this)">
+    <div class="recipe-row" data-cat="sides" data-slug="roasted-poblano-queso" onclick="toggleExpand(this)">
       <span class="rr-num">28</span>
-      <span class="rr-name">Torchy's Roasted Poblano Queso</span>
+      <span class="rr-name">Roasted Poblano Queso</span>
       <span class="rr-meta">Crew Tested · Queso Dip</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
 <div class="section-label">Pizza <span>1 recipe</span></div>
     <div class="recipe-row" data-cat="pizza" data-slug="detroit-pizza" onclick="toggleExpand(this)">
       <span class="rr-num">01</span>
       <span class="rr-name">Detroit-Style Pizza</span>
       <span class="rr-meta">Pizza · Detroit Style</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="section-label">Desserts &amp; Baking <span>35 recipes · A–Z</span></div>
-    <div class="recipe-row" data-cat="desserts" data-slug="biscoff-cookies" onclick="toggleExpand(this)">
+    <div class="section-label">Desserts &amp; Baking <span>37 recipes · A–Z</span></div>
+    <div class="recipe-row" data-cat="desserts" data-slug="speculoos-cookie-butter-cookies" onclick="toggleExpand(this)">
       <span class="rr-num">01</span>
-      <span class="rr-name">Biscoff Butter Cookies</span>
-      <span class="rr-meta">Cookies · Biscoff</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-name">Speculoos Cookie Butter Cookies</span>
+      <span class="rr-meta">Cookies · Speculoos</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="blueberry-muffins" onclick="toggleExpand(this)">
       <span class="rr-num">02</span>
       <span class="rr-name">Blueberry Muffins</span>
       <span class="rr-meta">Muffins · Bakery Style</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="browned-butter-cookies" onclick="toggleExpand(this)">
       <span class="rr-num">03</span>
       <span class="rr-name">Browned Butter Toffee Choc Chip Cookies</span>
       <span class="rr-meta">Cookies · Browned Butter</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="buttermilk-breakfast" onclick="toggleExpand(this)">
       <span class="rr-num">04</span>
       <span class="rr-name">Buttermilk Breakfast Trio</span>
       <span class="rr-meta">Breakfast · Buttermilk</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="kneaders-french-toast" onclick="toggleExpand(this)">
       <span class="rr-num">05</span>
       <span class="rr-name">Chunky Cinnamon French Toast</span>
       <span class="rr-meta">Breakfast · French Toast</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="cinnamon-rolls-brown-butter" onclick="toggleExpand(this)">
       <span class="rr-num">06</span>
       <span class="rr-name">Cinnamon Rolls (Brown Butter Frosting)</span>
       <span class="rr-meta">Baking · Cinnamon Rolls</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="pancakes" onclick="toggleExpand(this)">
       <span class="rr-num">07</span>
       <span class="rr-name">Fluffy Pancakes</span>
       <span class="rr-meta">Breakfast · Pancakes</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="blueberry-pop-tarts" onclick="toggleExpand(this)">
       <span class="rr-num">08</span>
       <span class="rr-name">Homemade Homemade Blueberry Toaster Pastries</span>
       <span class="rr-meta">Pastry · Breakfast</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="desserts" data-slug="nbc-vanilla" onclick="toggleExpand(this)">
+    <div class="recipe-row" data-cat="desserts" data-slug="bakery-vanilla-bundt" onclick="toggleExpand(this)">
       <span class="rr-num">09</span>
-      <span class="rr-name">Nothing Bundt Cake (Classic Vanilla)</span>
+      <span class="rr-name">Classic Vanilla Bundt Cake (Bakery Style)</span>
       <span class="rr-meta">Cake · Copycat</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="pumpkin-cinnamon-rolls" onclick="toggleExpand(this)">
       <span class="rr-num">10</span>
       <span class="rr-name">Pumpkin Cinnamon Rolls</span>
       <span class="rr-meta">Baking · Seasonal</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="raspberry-muffins" onclick="toggleExpand(this)">
       <span class="rr-num">11</span>
       <span class="rr-name">Raspberry Muffins</span>
       <span class="rr-meta">Muffins · Bakery Style</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="scotcheroos" onclick="toggleExpand(this)">
       <span class="rr-num">12</span>
       <span class="rr-name">Scotcheroos</span>
       <span class="rr-meta">No-Bake · Bars</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="cookies" onclick="toggleExpand(this)">
       <span class="rr-num">13</span>
       <span class="rr-name">Sinner Cookies</span>
       <span class="rr-meta">Baking · Cookies</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="sinner-v2" onclick="toggleExpand(this)">
       <span class="rr-num">14</span>
       <span class="rr-name">Sinner Cookies (Full Recipe)</span>
       <span class="rr-meta">Cookies · Crew Fave</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="vanilla-bundt" onclick="toggleExpand(this)">
-      <span class="rr-num">14b</span>
+      <span class="rr-num">15</span>
       <span class="rr-name">Vanilla Bundt Cake</span>
       <span class="rr-meta">Cake · Crowd Pleaser</span>
-      <span class="rr-arrow">→</span>
-    </div>
-    <div class="recipe-row" data-cat="desserts" data-slug="sourdough-sticky-buns" onclick="toggleExpand(this)">
-      <span class="rr-num">15</span>
-      <span class="rr-name">Sourdough Sticky Buns</span>
-      <span class="rr-meta">Sourdough · Overnight · Crew Photos</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="world-peace-cookies" onclick="toggleExpand(this)">
       <span class="rr-num">16</span>
       <span class="rr-name">World Peace Cookies</span>
-      <span class="rr-meta">Cookies · Chocolate · Dorie Greenspan</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-meta">Cookies · Chocolate · Sablé</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="toffee-chocolate-chip-cookies" onclick="toggleExpand(this)">
       <span class="rr-num">17</span>
       <span class="rr-name">Chocolate Chip Toffee Cookie</span>
       <span class="rr-meta">Cookies · Browned Butter · Toffee</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="fudge-brownies" onclick="toggleExpand(this)">
       <span class="rr-num">18</span>
       <span class="rr-name">Bakery-Style Fudge Brownies</span>
       <span class="rr-meta">Brownies · Chocolate · Fudgy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="sourdough-cinnamon-roll-focaccia" onclick="toggleExpand(this)">
       <span class="rr-num">19</span>
       <span class="rr-name">Sourdough Cinnamon Roll Focaccia</span>
       <span class="rr-meta">Sourdough · Bread · Cinnamon · Brunch</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="bakery-choc-chip-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">21</span>
+      <span class="rr-num">20</span>
       <span class="rr-name">The Thick Six (Bakery-Style Choc Chip Cookies)</span>
       <span class="rr-meta">Cookies · Cold Butter · Bakery Method</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="classic-choc-chip-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">22</span>
+      <span class="rr-num">21</span>
       <span class="rr-name">Classic Chocolate Chip Cookies</span>
       <span class="rr-meta">Cookies · Room Temp Butter · Classic</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="honey-butter-rolls" onclick="toggleExpand(this)">
-      <span class="rr-num">23</span>
+      <span class="rr-num">22</span>
       <span class="rr-name">Honey Butter Dinner Rolls</span>
       <span class="rr-meta">Bread · Dinner Rolls · Overnight</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="mini-key-lime-pies" onclick="toggleExpand(this)">
-      <span class="rr-num">24</span>
+      <span class="rr-num">23</span>
       <span class="rr-name">Mini Key Lime Pies</span>
       <span class="rr-meta">Dessert · Citrus · No Mixer</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="parmesan-herb-sourdough-rolls" onclick="toggleExpand(this)">
-      <span class="rr-num">25</span>
+      <span class="rr-num">24</span>
       <span class="rr-name">Parmesan Herb Sourdough Rolls</span>
       <span class="rr-meta">Sourdough · Bread · Levain Build</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="pecan-pie-cheesecake" onclick="toggleExpand(this)">
-      <span class="rr-num">26</span>
+      <span class="rr-num">25</span>
       <span class="rr-name">Pecan Pie Cheesecake</span>
       <span class="rr-meta">Dessert · Cheesecake · Showstopper</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="sourdough-brown-rolls" onclick="toggleExpand(this)">
-      <span class="rr-num">27</span>
+      <span class="rr-num">26</span>
       <span class="rr-name">Soft Sourdough Brown Bread Rolls</span>
       <span class="rr-meta">Sourdough · Bread · Tangzhong</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="sourdough-choc-chip-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">28</span>
+      <span class="rr-num">27</span>
       <span class="rr-name">Brown Butter Sourdough Cookies</span>
       <span class="rr-meta">Cookies · Brown Butter · Sourdough Discard</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="mastros-butter-cake" onclick="toggleExpand(this)">
-      <span class="rr-num">29</span>
+      <span class="rr-num">28</span>
       <span class="rr-name">Steakhouse Butter Cake</span>
       <span class="rr-meta">Crew Tested · Steakhouse Style</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="raspberry-cream-cheese-pie" onclick="toggleExpand(this)">
-      <span class="rr-num">30</span>
+      <span class="rr-num">29</span>
       <span class="rr-name">No-Bake Raspberry Cream Cheese Pie</span>
       <span class="rr-meta">Dessert · No-Bake · Berry</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="soft-sugar-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">31</span>
+      <span class="rr-num">30</span>
       <span class="rr-name">Soft Sugar Cookies</span>
       <span class="rr-meta">Cookies · Soft · Classic</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="caramel-apples" onclick="toggleExpand(this)">
-      <span class="rr-num">32</span>
+      <span class="rr-num">31</span>
       <span class="rr-name">Homemade Caramel Apples</span>
       <span class="rr-meta">Dessert · Candy · Fall</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="chewy-snickerdoodle-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">33</span>
+      <span class="rr-num">32</span>
       <span class="rr-name">Chewy Snickerdoodle Cookies</span>
       <span class="rr-meta">Cookies · Cinnamon · Chewy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="blueberry-white-chocolate-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">34</span>
+      <span class="rr-num">33</span>
       <span class="rr-name">Blueberry White Chocolate Cookies</span>
       <span class="rr-meta">Cookies · Blueberry · Swirl</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="bakery-blueberry-muffins" onclick="toggleExpand(this)">
-      <span class="rr-num">35</span>
+      <span class="rr-num">34</span>
       <span class="rr-name">Bakery-Style Blueberry Muffins (Jumbo)</span>
       <span class="rr-meta">Muffins · Breakfast · Bakery</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
+    </div>
+    <div class="recipe-row" data-cat="desserts" data-slug="double-chocolate-rolls" onclick="toggleExpand(this)">
+      <span class="rr-num">35</span>
+      <span class="rr-name">Double Chocolate Rolls</span>
+      <span class="rr-meta">Rolls · Chocolate</span>
+      <span class="rr-arrow">&rarr;</span>
+    </div>
+    <div class="recipe-row" data-cat="desserts" data-slug="garlic-parmesan-sourdough-pull-apart-rolls" onclick="toggleExpand(this)">
+      <span class="rr-num">36</span>
+      <span class="rr-name">Garlic Parmesan Sourdough Pull-Apart Rolls</span>
+      <span class="rr-meta">Sourdough · Bread · 24 Rolls</span>
+      <span class="rr-arrow">&rarr;</span>
+    </div>
+    <div class="recipe-row" data-cat="desserts" data-slug="jumbo-gooey-choc-chip-cookies" onclick="toggleExpand(this)">
+      <span class="rr-num">37</span>
+      <span class="rr-name">Jumbo Gooey Choc Chip Cookies</span>
+      <span class="rr-meta">Cookies · Chocolate · Jumbo</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
   </div>
 
@@ -1348,481 +965,481 @@ footer {
       <span class="rr-num">01</span>
       <span class="rr-name">BBQ Grilled Chicken</span>
       <span class="rr-meta">Chicken · BBQ</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="blackpepperchicken" onclick="toggleExpand(this)">
       <span class="rr-num">02</span>
       <span class="rr-name">Black Pepper Chicken</span>
       <span class="rr-meta">Chicken · Chinese</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="bolognese" onclick="toggleExpand(this)">
       <span class="rr-num">03</span>
       <span class="rr-name">Bolognese</span>
       <span class="rr-meta">Beef & Pork · Pasta</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="buffalo-chickpea-salad" onclick="toggleExpand(this)">
       <span class="rr-num">04</span>
       <span class="rr-name">Buffalo Chicken & Chickpea Salad</span>
       <span class="rr-meta">Salad · High Protein</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="butterchicken" onclick="toggleExpand(this)">
       <span class="rr-num">05</span>
       <span class="rr-name">Butter Chicken</span>
       <span class="rr-meta">Chicken · Indian</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="carnitas" onclick="toggleExpand(this)">
       <span class="rr-num">06</span>
       <span class="rr-name">Carnitas</span>
       <span class="rr-meta">Pork · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="frijoles" onclick="toggleExpand(this)">
       <span class="rr-num">07</span>
       <span class="rr-name">Cheesy Frijoles Charros</span>
       <span class="rr-meta">Chicken · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="cheesy-black-beans" onclick="toggleExpand(this)">
-      <span class="rr-num">07b</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="cheesy-black-beans" onclick="toggleExpand(this)">
+      <span class="rr-num">08</span>
       <span class="rr-name">Cheesy Black Beans</span>
       <span class="rr-meta">Beans · Tex-Mex</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="creamy-black-beans" onclick="toggleExpand(this)">
-      <span class="rr-num">07c</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="creamy-black-beans" onclick="toggleExpand(this)">
+      <span class="rr-num">09</span>
       <span class="rr-name">Creamy Black Beans</span>
       <span class="rr-meta">Beans · Tex-Mex</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="chipotle-black-beans" onclick="toggleExpand(this)">
-      <span class="rr-num">07d</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="chipotle-black-beans" onclick="toggleExpand(this)">
+      <span class="rr-num">10</span>
       <span class="rr-name">Chipotle Black Beans</span>
-      <span class="rr-meta">Beans · Chipotle Dupe</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-meta">Beans · Burrito Bowl Style</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="egg-chicken-salad" onclick="toggleExpand(this)">
-      <span class="rr-num">07e</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="egg-chicken-salad" onclick="toggleExpand(this)">
+      <span class="rr-num">11</span>
       <span class="rr-name">Egg Chicken Salad</span>
       <span class="rr-meta">High Protein · Meal Prep</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="buttermilk-pancakes" onclick="toggleExpand(this)">
-      <span class="rr-num">07f</span>
+    <div class="recipe-row" data-cat="full_meals" data-slug="buttermilk-pancakes" onclick="toggleExpand(this)">
+      <span class="rr-num">12</span>
       <span class="rr-name">Buttermilk Pancakes</span>
       <span class="rr-meta">Breakfast · Easy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chicken-burritos" onclick="toggleExpand(this)">
-      <span class="rr-num">08</span>
+      <span class="rr-num">13</span>
       <span class="rr-name">Chicken Burritos</span>
       <span class="rr-meta">Chicken · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="enchiladas" onclick="toggleExpand(this)">
-      <span class="rr-num">09</span>
+      <span class="rr-num">14</span>
       <span class="rr-name">Chicken Enchiladas Verdes</span>
       <span class="rr-meta">Chicken · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="gyros" onclick="toggleExpand(this)">
-      <span class="rr-num">10</span>
+      <span class="rr-num">15</span>
       <span class="rr-name">Chicken Gyros</span>
       <span class="rr-meta">Chicken · Greek</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chicken-marsala" onclick="toggleExpand(this)">
-      <span class="rr-num">11</span>
+      <span class="rr-num">16</span>
       <span class="rr-name">Chicken Marsala</span>
       <span class="rr-meta">Chicken · Italian-American</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="shawarma" onclick="toggleExpand(this)">
-      <span class="rr-num">12</span>
+      <span class="rr-num">17</span>
       <span class="rr-name">Chicken Shawarma</span>
       <span class="rr-meta">Chicken · Middle Eastern</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chuck-sandwich" onclick="toggleExpand(this)">
-      <span class="rr-num">13</span>
+      <span class="rr-num">18</span>
       <span class="rr-name">Chuck Roast Sandwich</span>
       <span class="rr-meta">Beef · Sandwich</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="coconut-lime-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">14</span>
+      <span class="rr-num">19</span>
       <span class="rr-name">Coconut Lime Cilantro Grilled Chicken</span>
       <span class="rr-meta">Chicken · Thai-Inspired</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="creamy-garlic-chicken-pasta" onclick="toggleExpand(this)">
-      <span class="rr-num">15</span>
+      <span class="rr-num">20</span>
       <span class="rr-name">Creamy Garlic Chicken Pasta</span>
       <span class="rr-meta">Chicken · Pasta · 30 min</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="crockpot-meatballs" onclick="toggleExpand(this)">
-      <span class="rr-num">16</span>
+      <span class="rr-num">21</span>
       <span class="rr-name">Crockpot Alfredo Meatballs</span>
       <span class="rr-meta">Beef · Crockpot</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="moros" onclick="toggleExpand(this)">
-      <span class="rr-num">17</span>
+      <span class="rr-num">22</span>
       <span class="rr-name">Cuban Black Beans & Rice</span>
       <span class="rr-meta">Rice · Cuban</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pork-adobo" onclick="toggleExpand(this)">
-      <span class="rr-num">18</span>
+      <span class="rr-num">23</span>
       <span class="rr-name">Filipino Pork Adobo</span>
       <span class="rr-meta">Pork · Filipino</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="french-chicken-casserole" onclick="toggleExpand(this)">
-      <span class="rr-num">19</span>
+      <span class="rr-num">24</span>
       <span class="rr-name">French Chicken Casserole</span>
       <span class="rr-meta">Chicken · French · Casserole</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="greekyogurt" onclick="toggleExpand(this)">
-      <span class="rr-num">20</span>
+      <span class="rr-num">25</span>
       <span class="rr-name">Greek Yogurt Chicken Wrap</span>
       <span class="rr-meta">Chicken · Greek</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="green-chili-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">21</span>
+      <span class="rr-num">26</span>
       <span class="rr-name">Green Chili Chicken Dip</span>
       <span class="rr-meta">Chicken · Dip</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="harissa-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">22</span>
+      <span class="rr-num">27</span>
       <span class="rr-name">Harissa Chicken</span>
       <span class="rr-meta">Chicken · North African</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jamaican-brown-stew-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">23</span>
+      <span class="rr-num">28</span>
       <span class="rr-name">Jamaican Brown Stew Chicken</span>
       <span class="rr-meta">Chicken · Jamaican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jamaican-chicken-stew" onclick="toggleExpand(this)">
-      <span class="rr-num">23b</span>
+      <span class="rr-num">29</span>
       <span class="rr-name">Jamaican Chicken Stew</span>
       <span class="rr-meta">Chicken · Jamaican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jerkchicken" onclick="toggleExpand(this)">
-      <span class="rr-num">24</span>
+      <span class="rr-num">30</span>
       <span class="rr-name">Jamaican Jerk Chicken</span>
       <span class="rr-meta">Chicken · Caribbean</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jamaican-rice-peas" onclick="toggleExpand(this)">
-      <span class="rr-num">25</span>
+      <span class="rr-num">31</span>
       <span class="rr-name">Jamaican Rice & Peas</span>
       <span class="rr-meta">Rice · Jamaican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="korean-braised-short-ribs" onclick="toggleExpand(this)">
-      <span class="rr-num">26</span>
+      <span class="rr-num">32</span>
       <span class="rr-name">Korean Braised Short Ribs</span>
       <span class="rr-meta">Beef · Korean · Braised</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="korean-fried-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">27</span>
+      <span class="rr-num">33</span>
       <span class="rr-name">Korean Fried Chicken</span>
       <span class="rr-meta">Chicken · Korean · Fried</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="koreanporkbowl" onclick="toggleExpand(this)">
-      <span class="rr-num">28</span>
+      <span class="rr-num">34</span>
       <span class="rr-name">Korean Pork Bowl</span>
       <span class="rr-meta">Pork · Korean</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="kung-pao-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">29</span>
+      <span class="rr-num">35</span>
       <span class="rr-name">Kung Pao Chicken</span>
       <span class="rr-meta">Chicken · Chinese · Stir-Fry</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="la-galbi" onclick="toggleExpand(this)">
-      <span class="rr-num">30</span>
+      <span class="rr-num">36</span>
       <span class="rr-name">LA Galbi (Korean BBQ Short Ribs)</span>
       <span class="rr-meta">Beef · Korean BBQ</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="lemongrassbeef" onclick="toggleExpand(this)">
-      <span class="rr-num">31</span>
+      <span class="rr-num">37</span>
       <span class="rr-name">Lemongrass Beef Stir-Fry</span>
       <span class="rr-meta">Beef · Asian</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="lemongrass-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">32</span>
+      <span class="rr-num">38</span>
       <span class="rr-name">Lemongrass Chicken</span>
       <span class="rr-meta">Chicken · Vietnamese</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="mac-and-cheese" onclick="toggleExpand(this)">
-      <span class="rr-num">33</span>
+      <span class="rr-num">39</span>
       <span class="rr-name">Mac & Cheese (Crew Mods)</span>
       <span class="rr-meta">Pasta · Mac & Cheese</span>
-      <span class="rr-arrow">→</span>
-    </div>
-    <div class="recipe-row" data-cat="full_meals" data-slug="yellowrice" onclick="toggleExpand(this)">
-      <span class="rr-num">34</span>
-      <span class="rr-name">Mediterranean Yellow Rice</span>
-      <span class="rr-meta">Rice · Mediterranean</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="mexicanbowl" onclick="toggleExpand(this)">
-      <span class="rr-num">35</span>
+      <span class="rr-num">40</span>
       <span class="rr-name">Mexican Bowl</span>
       <span class="rr-meta">Bowl · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="halal-cart-bowl" onclick="toggleExpand(this)">
-      <span class="rr-num">35b</span>
+      <span class="rr-num">41</span>
       <span class="rr-name">Halal Cart Chicken Bowl</span>
       <span class="rr-meta">Bowl · NYC Dupe</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="moo-shu-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">36</span>
+      <span class="rr-num">42</span>
       <span class="rr-name">Moo Shu Chicken</span>
       <span class="rr-meta">Chicken · Chinese · Stir-Fry</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jollof-rice" onclick="toggleExpand(this)">
-      <span class="rr-num">37</span>
+      <span class="rr-num">43</span>
       <span class="rr-name">Nigerian Jollof Rice</span>
       <span class="rr-meta">Rice · West African</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="padthai" onclick="toggleExpand(this)">
-      <span class="rr-num">38</span>
+      <span class="rr-num">44</span>
       <span class="rr-name">Pad Thai</span>
       <span class="rr-meta">Noodles · Thai</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pesto-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">39b</span>
+      <span class="rr-num">45</span>
       <span class="rr-name">Pesto Chicken Pasta</span>
       <span class="rr-meta">Pasta · 30 Minutes</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="penne" onclick="toggleExpand(this)">
-      <span class="rr-num">40</span>
+      <span class="rr-num">46</span>
       <span class="rr-name">Penne Vodka</span>
       <span class="rr-meta">Pasta · Italian-American</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="potroast" onclick="toggleExpand(this)">
-      <span class="rr-num">41</span>
+      <span class="rr-num">47</span>
       <span class="rr-name">Perfect Pot Roast</span>
       <span class="rr-meta">Beef · Comfort</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pestochicken" onclick="toggleExpand(this)">
-      <span class="rr-num">42</span>
+      <span class="rr-num">48</span>
       <span class="rr-name">Pesto Chicken & Broccoli</span>
       <span class="rr-meta">Chicken · One Pan</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pork-chile-verde" onclick="toggleExpand(this)">
-      <span class="rr-num">43</span>
+      <span class="rr-num">49</span>
       <span class="rr-name">Pork Chile Verde</span>
       <span class="rr-meta">Pork · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="costco-bowl" onclick="toggleExpand(this)">
-      <span class="rr-num">44</span>
+      <span class="rr-num">50</span>
       <span class="rr-name">Rotisserie Chicken Bowl</span>
       <span class="rr-meta">Bowl · Leftover Meal</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="short-rib-ragu" onclick="toggleExpand(this)">
-      <span class="rr-num">45</span>
+      <span class="rr-num">51</span>
       <span class="rr-name">Short Rib Ragù Pasta</span>
       <span class="rr-meta">Beef · Pasta</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="shredded-beef-tacos" onclick="toggleExpand(this)">
-      <span class="rr-num">46</span>
+      <span class="rr-num">52</span>
       <span class="rr-name">Shredded Beef Tacos</span>
       <span class="rr-meta">Beef · Tacos · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chipotle-barbacoa" onclick="toggleExpand(this)">
-      <span class="rr-num">47</span>
+      <span class="rr-num">53</span>
       <span class="rr-name">Slow Cooker Barbacoa</span>
       <span class="rr-meta">Beef · Mexican · Slow Cooker</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="smashburger" onclick="toggleExpand(this)">
-      <span class="rr-num">48</span>
+      <span class="rr-num">54</span>
       <span class="rr-name">Smash Burger</span>
       <span class="rr-meta">Beef · Burger</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="xlb" onclick="toggleExpand(this)">
-      <span class="rr-num">49</span>
+      <span class="rr-num">55</span>
       <span class="rr-name">Soup Dumplings (Xiao Long Bao)</span>
       <span class="rr-meta">Dumplings · Chinese</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
+    </div>
+    <div class="recipe-row" data-cat="full_meals" data-slug="spicy-coconut-curry-chicken-rice-bowl" onclick="toggleExpand(this)">
+      <span class="rr-num">56</span>
+      <span class="rr-name">Spicy Coconut Curry Chicken Rice Bowl</span>
+      <span class="rr-meta">Chicken · Coconut Curry</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="spicy-vodka-pasta" onclick="toggleExpand(this)">
-      <span class="rr-num">50</span>
+      <span class="rr-num">57</span>
       <span class="rr-name">Spicy Vodka Pasta</span>
       <span class="rr-meta">Pasta · Spicy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="texas-pulled-pork" onclick="toggleExpand(this)">
-      <span class="rr-num">51</span>
+      <span class="rr-num">58</span>
       <span class="rr-name">Texas Smoked Pulled Pork</span>
       <span class="rr-meta">Pork · Smoker</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="turmeric-rice-combo" onclick="toggleExpand(this)">
-      <span class="rr-num">52</span>
+      <span class="rr-num">59</span>
       <span class="rr-name">Turmeric Rice + Brazilian Beans + SW Salad</span>
       <span class="rr-meta">Bowl · Three-Component Meal</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="tuscan-chicken-pasta" onclick="toggleExpand(this)">
-      <span class="rr-num">53</span>
+      <span class="rr-num">60</span>
       <span class="rr-name">Tuscan Chicken Pasta</span>
       <span class="rr-meta">Chicken · Pasta · Tuscan</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="white-chicken-chili" onclick="toggleExpand(this)">
-      <span class="rr-num">54</span>
+      <span class="rr-num">61</span>
       <span class="rr-name">White Chicken Chili</span>
       <span class="rr-meta">Chicken · Chili</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="zuppatoscana" onclick="toggleExpand(this)">
-      <span class="rr-num">55</span>
+      <span class="rr-num">62</span>
       <span class="rr-name">Zuppa Toscana</span>
       <span class="rr-meta">Soup · Italian-American</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="short-rib-lasagna" onclick="toggleExpand(this)">
-      <span class="rr-num">56</span>
+      <span class="rr-num">63</span>
       <span class="rr-name">Short Rib Lasagna</span>
       <span class="rr-meta">Pasta · Beef · Weekend Project</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chicken-vindaloo" onclick="toggleExpand(this)">
-      <span class="rr-num">57</span>
+      <span class="rr-num">64</span>
       <span class="rr-name">Chicken Vindaloo (Easy)</span>
       <span class="rr-meta">Indian · Chicken · Spicy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="jalapeno-crack-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">58</span>
+      <span class="rr-num">65</span>
       <span class="rr-name">Crockpot Jalapeño Crack Chicken Sandwiches</span>
       <span class="rr-meta">Slow Cooker · Chicken · Sandwich</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="beef-birria" onclick="toggleExpand(this)">
-      <span class="rr-num">61</span>
+      <span class="rr-num">66</span>
       <span class="rr-name">Beef Birria</span>
       <span class="rr-meta">Mexican · Braise · Tacos</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="carne-guisada-crockpot" onclick="toggleExpand(this)">
-      <span class="rr-num">62</span>
+      <span class="rr-num">67</span>
       <span class="rr-name">Carne Guisada (Crockpot)</span>
       <span class="rr-meta">Tex-Mex · Crockpot · Easy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="carne-guisada-stovetop" onclick="toggleExpand(this)">
-      <span class="rr-num">63</span>
+      <span class="rr-num">68</span>
       <span class="rr-name">Carne Guisada (Stovetop)</span>
       <span class="rr-meta">Tex-Mex · Stovetop · Chile Sauce</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="caramelized-onion-chicken-pasta" onclick="toggleExpand(this)">
-      <span class="rr-num">64</span>
+      <span class="rr-num">69</span>
       <span class="rr-name">Caramelized Onion &amp; Garlic Chicken Pasta</span>
       <span class="rr-meta">Pasta · Oven-Roasted · One Pan</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chicken-chili-verde" onclick="toggleExpand(this)">
-      <span class="rr-num">65</span>
+      <span class="rr-num">70</span>
       <span class="rr-name">Chicken Chili Verde</span>
       <span class="rr-meta">Mexican · Braise · Green Chile</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="chicken-pad-see-ew" onclick="toggleExpand(this)">
-      <span class="rr-num">66</span>
+      <span class="rr-num">71</span>
       <span class="rr-name">Chicken Pad See Ew</span>
       <span class="rr-meta">Thai · Noodles · Wok</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="crispy-beef-stir-fry" onclick="toggleExpand(this)">
-      <span class="rr-num">67</span>
+      <span class="rr-num">72</span>
       <span class="rr-name">Crispy Beef Stir Fry</span>
       <span class="rr-meta">Chinese-Inspired · Wok · Stir Fry</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="crockpot-pollo-guisado" onclick="toggleExpand(this)">
-      <span class="rr-num">68</span>
+      <span class="rr-num">73</span>
       <span class="rr-name">Crockpot Pollo Guisado</span>
       <span class="rr-meta">Latin · Crockpot · Sofrito</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="lemongrass-chicken-carrot-salad" onclick="toggleExpand(this)">
-      <span class="rr-num">69</span>
+      <span class="rr-num">74</span>
       <span class="rr-name">Lemongrass Chicken &amp; Shredded Carrot Salad</span>
       <span class="rr-meta">Southeast Asian · Salad · Meal Prep</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="lomo-saltado" onclick="toggleExpand(this)">
-      <span class="rr-num">70</span>
+      <span class="rr-num">75</span>
       <span class="rr-name">Lomo Saltado</span>
       <span class="rr-meta">Peruvian · Stir Fry · Wok</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pad-kee-mao" onclick="toggleExpand(this)">
-      <span class="rr-num">71</span>
+      <span class="rr-num">76</span>
       <span class="rr-name">Pad Kee Mao (Thai Drunken Noodles)</span>
       <span class="rr-meta">Thai · Noodles · Wok</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="pepper-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">72</span>
+      <span class="rr-num">77</span>
       <span class="rr-name">Pepper Chicken</span>
       <span class="rr-meta">Indian-Inspired · Stir Fry · Bold</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="peruvian-chicken-coconut-rice" onclick="toggleExpand(this)">
-      <span class="rr-num">73</span>
+      <span class="rr-num">78</span>
       <span class="rr-name">Peruvian Chicken with Coconut Rice &amp; Ají Verde</span>
       <span class="rr-meta">Peruvian-Inspired · Grill · Big Batch</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="thai-basil-chicken" onclick="toggleExpand(this)">
-      <span class="rr-num">74</span>
+      <span class="rr-num">79</span>
       <span class="rr-name">Thai Basil Chicken (Pad Kra Pao)</span>
       <span class="rr-meta">Thai · Wok · 20 Minutes</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="full_meals" data-slug="shepherds-pie" onclick="toggleExpand(this)">
-      <span class="rr-num">75</span>
+      <span class="rr-num">80</span>
       <span class="rr-name">Shepherd's Pie</span>
       <span class="rr-meta">Crew Tested · Beef &amp; Comfort</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
   </div>
 
@@ -1833,169 +1450,169 @@ footer {
       <span class="rr-num">01</span>
       <span class="rr-name">Authentic Mexican Rice</span>
       <span class="rr-meta">Rice · Mexican · Side</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="avocadoeggrolls" onclick="toggleExpand(this)">
       <span class="rr-num">02</span>
       <span class="rr-name">Avocado Egg Rolls</span>
       <span class="rr-meta">Appetizer · Fried</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="slaw" onclick="toggleExpand(this)">
       <span class="rr-num">03</span>
       <span class="rr-name">Cabbage & Carrot Slaw</span>
       <span class="rr-meta">Slaw · Side Dish</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="charred-poblano-black-bean-salad" onclick="toggleExpand(this)">
       <span class="rr-num">04</span>
       <span class="rr-name">Charred Poblano Black Bean Salad</span>
       <span class="rr-meta">Salad · Beans</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="roastpotatoes" onclick="toggleExpand(this)">
       <span class="rr-num">05</span>
       <span class="rr-name">Crispy Roast Potatoes</span>
       <span class="rr-meta">Side · British</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="garlic-naan" onclick="toggleExpand(this)">
       <span class="rr-num">06</span>
       <span class="rr-name">Garlic Naan</span>
       <span class="rr-meta">Bread · Indian</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="greeksalad" onclick="toggleExpand(this)">
       <span class="rr-num">07</span>
       <span class="rr-name">Greek Salad</span>
       <span class="rr-meta">Salad · Greek</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="halal-garlic-sauce" onclick="toggleExpand(this)">
       <span class="rr-num">08</span>
       <span class="rr-name">Halal Cart Garlic Sauce</span>
       <span class="rr-meta">Sauce · Halal Cart Style</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="pitabread" onclick="toggleExpand(this)">
       <span class="rr-num">09</span>
       <span class="rr-name">Homemade Pita Bread</span>
       <span class="rr-meta">Bread · Mediterranean</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="ranch" onclick="toggleExpand(this)">
       <span class="rr-num">10</span>
       <span class="rr-name">Homemade Ranch</span>
       <span class="rr-meta">Dressing · Crew Recipe</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="yellowrice" onclick="toggleExpand(this)">
       <span class="rr-num">11</span>
       <span class="rr-name">Mediterranean Yellow Rice</span>
       <span class="rr-meta">Rice · Mediterranean</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="mexicanblackbeans" onclick="toggleExpand(this)">
       <span class="rr-num">12</span>
       <span class="rr-name">Mexican Black Beans</span>
       <span class="rr-meta">Beans · Mexican</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="orangesauce" onclick="toggleExpand(this)">
       <span class="rr-num">13</span>
       <span class="rr-name">Orange Chicken Sauce</span>
       <span class="rr-meta">Sauce · Asian</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="pad-thai-sauce" onclick="toggleExpand(this)">
       <span class="rr-num">14</span>
       <span class="rr-name">Pad Thai Sauce (Standalone)</span>
       <span class="rr-meta">Sauce · Thai</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="vinaigrette" onclick="toggleExpand(this)">
       <span class="rr-num">15</span>
       <span class="rr-name">Parmesan Vinaigrette</span>
       <span class="rr-meta">Sauce · Dressing</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="alfredo" onclick="toggleExpand(this)">
       <span class="rr-num">16</span>
       <span class="rr-name">Simple Alfredo Sauce</span>
       <span class="rr-meta">Sauce · Italian</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="chipotlebeans" onclick="toggleExpand(this)">
       <span class="rr-num">17</span>
       <span class="rr-name">Smoky Black Beans</span>
       <span class="rr-meta">Beans · Copycat</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="sourdough-english-muffins" onclick="toggleExpand(this)">
       <span class="rr-num">18</span>
       <span class="rr-name">Sourdough English Muffins</span>
       <span class="rr-meta">Bread · Sourdough</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="texas-bbq-sauce" onclick="toggleExpand(this)">
       <span class="rr-num">19</span>
       <span class="rr-name">Texas BBQ Sauce</span>
       <span class="rr-meta">Sauce · Texas BBQ</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="cafe-rio-dressing" onclick="toggleExpand(this)">
+    <div class="recipe-row" data-cat="sides" data-slug="tomatillo-ranch-dressing" onclick="toggleExpand(this)">
       <span class="rr-num">20</span>
       <span class="rr-name">Tomatillo Ranch Dressing</span>
       <span class="rr-meta">Dressing · Sauce · Copycat</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="crew-bbq-sauce" onclick="toggleExpand(this)">
       <span class="rr-num">21</span>
       <span class="rr-name">Gold BBQ Sauce</span>
       <span class="rr-meta">Sauce · BBQ · Mustard-Based</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="salsa-de-rabano" onclick="toggleExpand(this)">
       <span class="rr-num">22</span>
       <span class="rr-name">Salsa de Rábano</span>
       <span class="rr-meta">Salsa · Mexican · Radish</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="italian-herb-sourdough-rolls" onclick="toggleExpand(this)">
       <span class="rr-num">23</span>
       <span class="rr-name">Italian Herb Sourdough Sub Rolls</span>
       <span class="rr-meta">Bread · Sourdough · Cheesy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="cinnamon-honey-butter" onclick="toggleExpand(this)">
       <span class="rr-num">24</span>
       <span class="rr-name">Cinnamon Honey Butter</span>
       <span class="rr-meta">Condiment · 5 Ingredients · No Cook</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="mustard-bbq-sauce" onclick="toggleExpand(this)">
       <span class="rr-num">25</span>
       <span class="rr-name">Mustard BBQ Sauce</span>
-      <span class="rr-meta">BBQ Sauce · Evan LeRoy · Mustard Base</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-meta">BBQ Sauce · Mustard Base</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="salsa-cascabel" onclick="toggleExpand(this)">
       <span class="rr-num">26</span>
       <span class="rr-name">Salsa de Chile Cascabel</span>
       <span class="rr-meta">Salsa · Comal · Cascabel Chile</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="sides" data-slug="salsa-roja" onclick="toggleExpand(this)">
       <span class="rr-num">27</span>
       <span class="rr-name">Salsa Roja (Chile de Árbol)</span>
       <span class="rr-meta">Salsa · Taquera · Chile de Arbol</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="sides" data-slug="torchys-queso" onclick="toggleExpand(this)">
+    <div class="recipe-row" data-cat="sides" data-slug="roasted-poblano-queso" onclick="toggleExpand(this)">
       <span class="rr-num">28</span>
-      <span class="rr-name">Torchy's Roasted Poblano Queso</span>
+      <span class="rr-name">Roasted Poblano Queso</span>
       <span class="rr-meta">Crew Tested · Queso Dip</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
   </div>
 
@@ -2006,222 +1623,234 @@ footer {
       <span class="rr-num">01</span>
       <span class="rr-name">Detroit-Style Pizza</span>
       <span class="rr-meta">Pizza · Detroit Style</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
   </div>
 
   <!-- DESSERTS -->
   <div class="recipe-section" id="section-desserts">
-    <div class="section-label">Desserts &amp; Baking <span>35 recipes · A–Z</span></div>
-    <div class="recipe-row" data-cat="desserts" data-slug="biscoff-cookies" onclick="toggleExpand(this)">
+    <div class="section-label">Desserts &amp; Baking <span>37 recipes · A–Z</span></div>
+    <div class="recipe-row" data-cat="desserts" data-slug="speculoos-cookie-butter-cookies" onclick="toggleExpand(this)">
       <span class="rr-num">01</span>
-      <span class="rr-name">Biscoff Butter Cookies</span>
-      <span class="rr-meta">Cookies · Biscoff</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-name">Speculoos Cookie Butter Cookies</span>
+      <span class="rr-meta">Cookies · Speculoos</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="blueberry-muffins" onclick="toggleExpand(this)">
       <span class="rr-num">02</span>
       <span class="rr-name">Blueberry Muffins</span>
       <span class="rr-meta">Muffins · Bakery Style</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="browned-butter-cookies" onclick="toggleExpand(this)">
       <span class="rr-num">03</span>
       <span class="rr-name">Browned Butter Toffee Choc Chip Cookies</span>
       <span class="rr-meta">Cookies · Browned Butter</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="buttermilk-breakfast" onclick="toggleExpand(this)">
       <span class="rr-num">04</span>
       <span class="rr-name">Buttermilk Breakfast Trio</span>
       <span class="rr-meta">Breakfast · Buttermilk</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="kneaders-french-toast" onclick="toggleExpand(this)">
       <span class="rr-num">05</span>
       <span class="rr-name">Chunky Cinnamon French Toast</span>
       <span class="rr-meta">Breakfast · French Toast</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="cinnamon-rolls-brown-butter" onclick="toggleExpand(this)">
       <span class="rr-num">06</span>
       <span class="rr-name">Cinnamon Rolls (Brown Butter Frosting)</span>
       <span class="rr-meta">Baking · Cinnamon Rolls</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="pancakes" onclick="toggleExpand(this)">
       <span class="rr-num">07</span>
       <span class="rr-name">Fluffy Pancakes</span>
       <span class="rr-meta">Breakfast · Pancakes</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="blueberry-pop-tarts" onclick="toggleExpand(this)">
       <span class="rr-num">08</span>
       <span class="rr-name">Homemade Homemade Blueberry Toaster Pastries</span>
       <span class="rr-meta">Pastry · Breakfast</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
-    <div class="recipe-row" data-cat="desserts" data-slug="nbc-vanilla" onclick="toggleExpand(this)">
+    <div class="recipe-row" data-cat="desserts" data-slug="bakery-vanilla-bundt" onclick="toggleExpand(this)">
       <span class="rr-num">09</span>
-      <span class="rr-name">Nothing Bundt Cake (Classic Vanilla)</span>
+      <span class="rr-name">Classic Vanilla Bundt Cake (Bakery Style)</span>
       <span class="rr-meta">Cake · Copycat</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="pumpkin-cinnamon-rolls" onclick="toggleExpand(this)">
       <span class="rr-num">10</span>
       <span class="rr-name">Pumpkin Cinnamon Rolls</span>
       <span class="rr-meta">Baking · Seasonal</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="raspberry-muffins" onclick="toggleExpand(this)">
       <span class="rr-num">11</span>
       <span class="rr-name">Raspberry Muffins</span>
       <span class="rr-meta">Muffins · Bakery Style</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="scotcheroos" onclick="toggleExpand(this)">
       <span class="rr-num">12</span>
       <span class="rr-name">Scotcheroos</span>
       <span class="rr-meta">No-Bake · Bars</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="cookies" onclick="toggleExpand(this)">
       <span class="rr-num">13</span>
       <span class="rr-name">Sinner Cookies</span>
       <span class="rr-meta">Baking · Cookies</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="sinner-v2" onclick="toggleExpand(this)">
       <span class="rr-num">14</span>
       <span class="rr-name">Sinner Cookies (Full Recipe)</span>
       <span class="rr-meta">Cookies · Crew Fave</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="vanilla-bundt" onclick="toggleExpand(this)">
-      <span class="rr-num">14b</span>
+      <span class="rr-num">15</span>
       <span class="rr-name">Vanilla Bundt Cake</span>
       <span class="rr-meta">Cake · Crowd Pleaser</span>
-      <span class="rr-arrow">→</span>
-    </div>
-    <div class="recipe-row" data-cat="desserts" data-slug="sourdough-sticky-buns" onclick="toggleExpand(this)">
-      <span class="rr-num">15</span>
-      <span class="rr-name">Sourdough Sticky Buns</span>
-      <span class="rr-meta">Sourdough · Overnight · Crew Photos</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="world-peace-cookies" onclick="toggleExpand(this)">
       <span class="rr-num">16</span>
       <span class="rr-name">World Peace Cookies</span>
-      <span class="rr-meta">Cookies · Chocolate · Dorie Greenspan</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-meta">Cookies · Chocolate · Sablé</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="toffee-chocolate-chip-cookies" onclick="toggleExpand(this)">
       <span class="rr-num">17</span>
       <span class="rr-name">Chocolate Chip Toffee Cookie</span>
       <span class="rr-meta">Cookies · Browned Butter · Toffee</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="fudge-brownies" onclick="toggleExpand(this)">
       <span class="rr-num">18</span>
       <span class="rr-name">Bakery-Style Fudge Brownies</span>
       <span class="rr-meta">Brownies · Chocolate · Fudgy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="sourdough-cinnamon-roll-focaccia" onclick="toggleExpand(this)">
       <span class="rr-num">19</span>
       <span class="rr-name">Sourdough Cinnamon Roll Focaccia</span>
       <span class="rr-meta">Sourdough · Bread · Cinnamon · Brunch</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="bakery-choc-chip-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">21</span>
+      <span class="rr-num">20</span>
       <span class="rr-name">The Thick Six (Bakery-Style Choc Chip Cookies)</span>
       <span class="rr-meta">Cookies · Cold Butter · Bakery Method</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="classic-choc-chip-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">22</span>
+      <span class="rr-num">21</span>
       <span class="rr-name">Classic Chocolate Chip Cookies</span>
       <span class="rr-meta">Cookies · Room Temp Butter · Classic</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="honey-butter-rolls" onclick="toggleExpand(this)">
-      <span class="rr-num">23</span>
+      <span class="rr-num">22</span>
       <span class="rr-name">Honey Butter Dinner Rolls</span>
       <span class="rr-meta">Bread · Dinner Rolls · Overnight</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="mini-key-lime-pies" onclick="toggleExpand(this)">
-      <span class="rr-num">24</span>
+      <span class="rr-num">23</span>
       <span class="rr-name">Mini Key Lime Pies</span>
       <span class="rr-meta">Dessert · Citrus · No Mixer</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="parmesan-herb-sourdough-rolls" onclick="toggleExpand(this)">
-      <span class="rr-num">25</span>
+      <span class="rr-num">24</span>
       <span class="rr-name">Parmesan Herb Sourdough Rolls</span>
       <span class="rr-meta">Sourdough · Bread · Levain Build</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="pecan-pie-cheesecake" onclick="toggleExpand(this)">
-      <span class="rr-num">26</span>
+      <span class="rr-num">25</span>
       <span class="rr-name">Pecan Pie Cheesecake</span>
       <span class="rr-meta">Dessert · Cheesecake · Showstopper</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="sourdough-brown-rolls" onclick="toggleExpand(this)">
-      <span class="rr-num">27</span>
+      <span class="rr-num">26</span>
       <span class="rr-name">Soft Sourdough Brown Bread Rolls</span>
       <span class="rr-meta">Sourdough · Bread · Tangzhong</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="sourdough-choc-chip-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">28</span>
+      <span class="rr-num">27</span>
       <span class="rr-name">Brown Butter Sourdough Cookies</span>
       <span class="rr-meta">Cookies · Brown Butter · Sourdough Discard</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="mastros-butter-cake" onclick="toggleExpand(this)">
-      <span class="rr-num">29</span>
+      <span class="rr-num">28</span>
       <span class="rr-name">Steakhouse Butter Cake</span>
       <span class="rr-meta">Crew Tested · Steakhouse Style</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="raspberry-cream-cheese-pie" onclick="toggleExpand(this)">
-      <span class="rr-num">30</span>
+      <span class="rr-num">29</span>
       <span class="rr-name">No-Bake Raspberry Cream Cheese Pie</span>
       <span class="rr-meta">Dessert · No-Bake · Berry</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="soft-sugar-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">31</span>
+      <span class="rr-num">30</span>
       <span class="rr-name">Soft Sugar Cookies</span>
       <span class="rr-meta">Cookies · Soft · Classic</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="caramel-apples" onclick="toggleExpand(this)">
-      <span class="rr-num">32</span>
+      <span class="rr-num">31</span>
       <span class="rr-name">Homemade Caramel Apples</span>
       <span class="rr-meta">Dessert · Candy · Fall</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="chewy-snickerdoodle-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">33</span>
+      <span class="rr-num">32</span>
       <span class="rr-name">Chewy Snickerdoodle Cookies</span>
       <span class="rr-meta">Cookies · Cinnamon · Chewy</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="blueberry-white-chocolate-cookies" onclick="toggleExpand(this)">
-      <span class="rr-num">34</span>
+      <span class="rr-num">33</span>
       <span class="rr-name">Blueberry White Chocolate Cookies</span>
       <span class="rr-meta">Cookies · Blueberry · Swirl</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
     <div class="recipe-row" data-cat="desserts" data-slug="bakery-blueberry-muffins" onclick="toggleExpand(this)">
-      <span class="rr-num">35</span>
+      <span class="rr-num">34</span>
       <span class="rr-name">Bakery-Style Blueberry Muffins (Jumbo)</span>
       <span class="rr-meta">Muffins · Breakfast · Bakery</span>
-      <span class="rr-arrow">→</span>
+      <span class="rr-arrow">&rarr;</span>
+    </div>
+    <div class="recipe-row" data-cat="desserts" data-slug="double-chocolate-rolls" onclick="toggleExpand(this)">
+      <span class="rr-num">35</span>
+      <span class="rr-name">Double Chocolate Rolls</span>
+      <span class="rr-meta">Rolls · Chocolate</span>
+      <span class="rr-arrow">&rarr;</span>
+    </div>
+    <div class="recipe-row" data-cat="desserts" data-slug="garlic-parmesan-sourdough-pull-apart-rolls" onclick="toggleExpand(this)">
+      <span class="rr-num">36</span>
+      <span class="rr-name">Garlic Parmesan Sourdough Pull-Apart Rolls</span>
+      <span class="rr-meta">Sourdough · Bread · 24 Rolls</span>
+      <span class="rr-arrow">&rarr;</span>
+    </div>
+    <div class="recipe-row" data-cat="desserts" data-slug="jumbo-gooey-choc-chip-cookies" onclick="toggleExpand(this)">
+      <span class="rr-num">37</span>
+      <span class="rr-name">Jumbo Gooey Choc Chip Cookies</span>
+      <span class="rr-meta">Cookies · Chocolate · Jumbo</span>
+      <span class="rr-arrow">&rarr;</span>
     </div>
   </div>
 
@@ -2237,7 +1866,7 @@ footer {
     <div class="az-row" onclick="openFromAZ('fudge-brownies')"><div class="az-name">Bakery-Style Fudge Brownies</div><div class="az-desc">Dense, fudgy chocolate brownies with a crackly top and melty chip pockets</div></div>
     <div class="az-row"><div class="az-name">BBQ Grilled Chicken</div><div class="az-desc">Smoky sweet glaze with a proper char finish — backyard staple</div></div>
     <div class="az-row" onclick="openFromAZ('beef-birria')"><div class="az-name">Beef Birria</div><div class="az-desc">Beef shank and chuck roast braised 3–3.5 hours in a guajillo, ancho, and arbol chile consommé.</div></div>
-    <div class="az-row"><div class="az-name">Biscoff Butter Cookies</div><div class="az-desc">Speculoos-spiced dough with a chewy center and crispy edge</div></div>
+    <div class="az-row"><div class="az-name">Speculoos Cookie Butter Cookies</div><div class="az-desc">Speculoos-spiced dough with a chewy center and crispy edge</div></div>
     <div class="az-row"><div class="az-name">Black Pepper Chicken</div><div class="az-desc">Wok-tossed chicken with bold cracked pepper heat and oyster sauce</div></div>
     <div class="az-row"><div class="az-name">Blueberry Muffins</div><div class="az-desc">Moist bakery-style crumb with a burst-top crust and lemon zest</div></div>
     <div class="az-row" onclick="openFromAZ('blueberry-white-chocolate-cookies')"><div class="az-name">Blueberry White Chocolate Cookies</div><div class="az-desc">Soft cookies with a cooked blueberry swirl and chunks of white chocolate.</div></div>
@@ -2263,7 +1892,7 @@ footer {
     <div class="az-row" onclick="openFromAZ('cinnamon-honey-butter')"><div class="az-name">Cinnamon Honey Butter</div><div class="az-desc">Two sticks of butter whipped with honey, powdered sugar, cinnamon, and vanilla until light and spreadable.</div></div>
     <div class="az-row" onclick="openFromAZ('classic-choc-chip-cookies')"><div class="az-name">Classic Chocolate Chip Cookies</div><div class="az-desc">Room temperature butter, brown sugar, cornstarch for chew, and a mandatory 2-hour chill.</div></div>
     <div class="az-row"><div class="az-name">Creamy Black Beans</div><div class="az-desc">Spiced with cumin and smoked paprika, mashed to your texture — the fat you use makes all the difference</div></div>
-    <div class="az-row" onclick="openFromAZ('chipotle-black-beans')"><div class="az-name">Chipotle Black Beans</div><div class="az-desc">Dried beans simmered 2 hours with chipotle chilies, adobo sauce, and bay leaves — the Chipotle dupe</div></div>
+    <div class="az-row" onclick="openFromAZ('chipotle-black-beans')"><div class="az-name">Chipotle Black Beans</div><div class="az-desc">Dried beans simmered 2 hours with chipotle chilies, adobo sauce, and bay leaves — burrito-bowl style</div></div>
     <div class="az-row"><div class="az-name">Cheesy Frijoles Charros</div><div class="az-desc">Bacon-studded cowboy beans with melted cheese and jalapeño</div></div>
     <div class="az-row" onclick="openFromAZ('toffee-chocolate-chip-cookies')"><div class="az-name">Chocolate Chip Toffee Cookie</div><div class="az-desc">Browned butter cookie with toffee crunch, chocolate chips, and Maldon on top</div></div>
     <div class="az-row"><div class="az-name">Chicken Burritos</div><div class="az-desc">Stuffed tight with rice, beans, and seasoned chicken — seared on the flat top</div></div>
@@ -2286,6 +1915,7 @@ footer {
 
     <div class="az-letter-head">D</div>
     <div class="az-row"><div class="az-name">Detroit-Style Pizza</div><div class="az-desc">Thick rectangular pan pizza with lacey-edged cheese crust and sauce on top</div></div>
+    <div class="az-row" onclick="openFromAZ('double-chocolate-rolls')"><div class="az-name">Double Chocolate Rolls</div><div class="az-desc">Cocoa dough with a chocolate brown sugar filling, soaked in warm cream and topped with chocolate cream cheese icing</div></div>
 
     <div class="az-letter-head">E</div>
     <div class="az-row" onclick="openFromAZ('egg-chicken-salad')"><div class="az-name">Egg Chicken Salad</div><div class="az-desc">Rotisserie chicken and boiled eggs smashed into blended cottage cheese sauce — built for meal prep</div></div>
@@ -2297,6 +1927,7 @@ footer {
 
     <div class="az-letter-head">G</div>
     <div class="az-row"><div class="az-name">Garlic Naan</div><div class="az-desc">Skillet-charred flatbread brushed with garlic butter and fresh cilantro</div></div>
+    <div class="az-row" onclick="openFromAZ('garlic-parmesan-sourdough-pull-apart-rolls')"><div class="az-name">Garlic Parmesan Sourdough Pull-Apart Rolls</div><div class="az-desc">24 soft sourdough rolls dunked in garlic-parmesan butter and baked in one 9x13 pan</div></div>
     <div class="az-row"><div class="az-name">Greek Salad</div><div class="az-desc">Kalamata olives, feta, cucumber, and tomato — no lettuce needed</div></div>
     <div class="az-row"><div class="az-name">Greek Yogurt Chicken Wrap</div><div class="az-desc">Tzatziki, marinated chicken, and fresh veg in a warm flatbread</div></div>
     <div class="az-row"><div class="az-name">Green Chili Chicken Dip</div><div class="az-desc">Creamy, spicy, cheesy dip ready for a full bag of chips</div></div>
@@ -2321,6 +1952,7 @@ footer {
     <div class="az-row"><div class="az-name">Jamaican Jerk Chicken</div><div class="az-desc">Allspice and scotch bonnet heat, charred skin, smoke if you have it</div></div>
     <div class="az-row"><div class="az-name">Jamaican Rice &amp; Peas</div><div class="az-desc">Coconut milk and kidney beans cooked into fluffy rice — Sunday classic</div></div>
     <div class="az-row" onclick="openFromAZ('jalapeno-crack-chicken')"><div class="az-name">Jalapeño Crack Chicken Sandwiches (Crockpot)</div><div class="az-desc">Ranch-seasoned chicken slow-cooked with pickled jalapeños, cream cheese, cheddar, and crispy bacon on brioche</div></div>
+    <div class="az-row" onclick="openFromAZ('jumbo-gooey-choc-chip-cookies')"><div class="az-name">Jumbo Gooey Choc Chip Cookies</div><div class="az-desc">Six thick, soft, gooey jumbo cookies loaded with milk chocolate chips and semi-sweet chunks</div></div>
 
     <div class="az-letter-head">K</div>
     <div class="az-row"><div class="az-name">Korean Braised Short Ribs</div><div class="az-desc">Galbi-jjim — fall-off-the-bone ribs in a sweet soy and pear braise</div></div>
@@ -2339,15 +1971,15 @@ footer {
     <div class="az-row"><div class="az-name">Mac &amp; Cheese (Crew Mods)</div><div class="az-desc">Classic upgraded with gruyère, sharp cheddar, and a breadcrumb crust</div></div>
     <div class="az-row"><div class="az-name">Mediterranean Yellow Rice</div><div class="az-desc">Turmeric and warm spices — fluffy, fragrant, pairs with everything</div></div>
     <div class="az-row"><div class="az-name">Mexican Black Beans</div><div class="az-desc">Seasoned with cumin, garlic, and chipotle — the side that goes with everything</div></div>
-    <div class="az-row"><div class="az-name">Mexican Bowl</div><div class="az-desc">Build-your-own Chipotle-style at home with carnitas or barbacoa</div></div>
+    <div class="az-row"><div class="az-name">Mexican Bowl</div><div class="az-desc">Build-your-own burrito bowls at home with carnitas or barbacoa</div></div>
     <div class="az-row" onclick="openFromAZ('mini-key-lime-pies')"><div class="az-name">Mini Key Lime Pies</div><div class="az-desc">Graham cracker crusts pressed into a muffin tin, filled with a condensed milk and key lime filling, baked until just set.</div></div>
     <div class="az-row"><div class="az-name">Moo Shu Chicken</div><div class="az-desc">Savoy cabbage, eggs, and chicken in hoisin-brushed flour tortilla wraps</div></div>
-    <div class="az-row" onclick="openFromAZ('mustard-bbq-sauce')"><div class="az-name">Mustard BBQ Sauce</div><div class="az-desc">Evan LeRoy's restaurant recipe scaled for home — a Worcestershire-mustard base with Frank's, emulsified with oil and xanthan gum into a glos</div></div>
+    <div class="az-row" onclick="openFromAZ('mustard-bbq-sauce')"><div class="az-name">Mustard BBQ Sauce</div><div class="az-desc">A restaurant recipe scaled for home — a Worcestershire-mustard base with Frank's, emulsified with oil and xanthan gum into a glos</div></div>
 
     <div class="az-letter-head">N</div>
     <div class="az-row"><div class="az-name">Nigerian Jollof Rice</div><div class="az-desc">Party rice — smoky tomato base, deeply seasoned, the one everyone asks about</div></div>
     <div class="az-row" onclick="openFromAZ('raspberry-cream-cheese-pie')"><div class="az-name">No-Bake Raspberry Cream Cheese Pie</div><div class="az-desc">Graham crust, fluffy cream cheese layer, and a cooked raspberry topping — chilled, no oven.</div></div>
-    <div class="az-row"><div class="az-name">Nothing Bundt Cake (Classic Vanilla)</div><div class="az-desc">Copycat bundt with a moist vanilla crumb and signature cream cheese frosting drip</div></div>
+    <div class="az-row"><div class="az-name">Classic Vanilla Bundt Cake (Bakery Style)</div><div class="az-desc">Copycat bundt with a moist vanilla crumb and signature cream cheese frosting drip</div></div>
 
     <div class="az-letter-head">O</div>
     <div class="az-row"><div class="az-name">Orange Chicken Sauce</div><div class="az-desc">Sticky, citrus-sweet glaze for tossing with fried chicken</div></div>
@@ -2370,7 +2002,7 @@ footer {
 
     <div class="az-letter-head">R</div>
     <div class="az-row"><div class="az-name">Raspberry Muffins</div><div class="az-desc">Tart berry burst in a tender crumb with a crunchy sugar top</div></div>
-    <div class="az-row"><div class="az-name">Roasted Poblano Queso</div><div class="az-desc">Torchy's-inspired — charred green chiles, roasted tomatoes, verde sauce, and Boar's Head American</div></div>
+    <div class="az-row"><div class="az-name">Roasted Poblano Queso</div><div class="az-desc">Restaurant-style — charred green chiles, roasted tomatoes, verde sauce, and Boar's Head American</div></div>
     <div class="az-row"><div class="az-name">Rotisserie Chicken Bowl</div><div class="az-desc">Fast assembly, big flavors built around a store-bought rotisserie bird</div></div>
 
     <div class="az-letter-head">S</div>
@@ -2384,7 +2016,7 @@ footer {
     <div class="az-row"><div class="az-name">Shredded Beef Tacos</div><div class="az-desc">Slow-cooked beef, street-style served on warm corn tortillas</div></div>
     <div class="az-row"><div class="az-name">Simple Alfredo Sauce</div><div class="az-desc">Butter, heavy cream, parmesan — nothing else, done in 10 minutes</div></div>
     <div class="az-row"><div class="az-name">Sinner Cookies</div><div class="az-desc">Over-the-top chocolate cookies — not for the faint of heart</div></div>
-    <div class="az-row"><div class="az-name">Slow Cooker Barbacoa</div><div class="az-desc">Chipotle-style beef, set it all day, shred and pile into anything</div></div>
+    <div class="az-row"><div class="az-name">Slow Cooker Barbacoa</div><div class="az-desc">Restaurant-style beef, set it all day, shred and pile into anything</div></div>
     <div class="az-row"><div class="az-name">Smash Burger</div><div class="az-desc">Thin patty, crispy lacy edges, American cheese, special sauce</div></div>
     <div class="az-row"><div class="az-name">Smoky Black Beans</div><div class="az-desc">Cumin, smoked paprika, and garlic — deeply savory side</div></div>
     <div class="az-row" onclick="openFromAZ('sourdough-brown-rolls')"><div class="az-name">Soft Sourdough Brown Bread Rolls</div><div class="az-desc">Tangzhong starter meets sourdough discard — molasses and cocoa give these rolls their deep colour and a slight bittersweet depth.</div></div>
@@ -2392,17 +2024,17 @@ footer {
     <div class="az-row"><div class="az-name">Soup Dumplings (Xiao Long Bao)</div><div class="az-desc">Pork and soup sealed inside a delicate pleated wrapper</div></div>
     <div class="az-row" onclick="openFromAZ('sourdough-cinnamon-roll-focaccia')"><div class="az-name">Sourdough Cinnamon Roll Focaccia</div><div class="az-desc">Airy sourdough focaccia loaded with cinnamon-sugar filling and cream cheese frosting</div></div>
     <div class="az-row"><div class="az-name">Sourdough English Muffins</div><div class="az-desc">Nooks and crannies, griddle-cooked from scratch — better than anything from a bag</div></div>
-    <div class="az-row"><div class="az-name">Sourdough Sticky Buns</div><div class="az-desc">Caramel pull-apart with a pecan and brown sugar top</div></div>
+    <div class="az-row" onclick="openFromAZ('spicy-coconut-curry-chicken-rice-bowl')"><div class="az-name">Spicy Coconut Curry Chicken Rice Bowl</div><div class="az-desc">Seared spiced chicken over jasmine rice with a spicy coconut curry broth, lime and chili oil</div></div>
     <div class="az-row"><div class="az-name">Spicy Vodka Pasta</div><div class="az-desc">Rigatoni in a spicy pink sauce with nduja and fresh basil</div></div>
-    <div class="az-row" onclick="openFromAZ('mastros-butter-cake')"><div class="az-name">Steakhouse Butter Cake</div><div class="az-desc">Source: cucinabyelena.com.</div></div>
+    <div class="az-row" onclick="openFromAZ('mastros-butter-cake')"><div class="az-name">Steakhouse Butter Cake</div><div class="az-desc">Individual ramekin cakes with a cream cheese layer that sinks in for a gooey center</div></div>
 
     <div class="az-letter-head">T</div>
     <div class="az-row"><div class="az-name">Texas BBQ Sauce</div><div class="az-desc">Thick, smoky, tangy — no sweetness overload, built for brisket</div></div>
     <div class="az-row"><div class="az-name">Texas Smoked Pulled Pork</div><div class="az-desc">Low-and-slow pork shoulder with a bark crust and smoke ring</div></div>
     <div class="az-row" onclick="openFromAZ('thai-basil-chicken')"><div class="az-name">Thai Basil Chicken (Pad Kra Pao)</div><div class="az-desc">Velveted chicken, bird's eye chilies, and an oyster-dark soy sauce hit with Thai basil at the end.</div></div>
     <div class="az-row" onclick="openFromAZ('bakery-choc-chip-cookies')"><div class="az-name">The Thick Six (Bakery-Style Choc Chip Cookies)</div><div class="az-desc">Six jumbo cookies made with cold butter, cornstarch for chew, and a mandatory chill — the method that gets you bakery-thick cookies at home.</div></div>
-    <div class="az-row"><div class="az-name">Tomatillo Ranch Dressing</div><div class="az-desc">Creamy, tangy verde-style ranch — the Chuy's copycat</div></div>
-    <div class="az-row" onclick="openFromAZ('torchys-queso')"><div class="az-name">Torchy's Roasted Poblano Queso</div><div class="az-desc">This is the real one.</div></div>
+    <div class="az-row"><div class="az-name">Tomatillo Ranch Dressing</div><div class="az-desc">Creamy, tangy verde-style ranch — the restaurant-style classic</div></div>
+    <div class="az-row" onclick="openFromAZ('roasted-poblano-queso')"><div class="az-name">Roasted Poblano Queso</div><div class="az-desc">This is the real one.</div></div>
     <div class="az-row"><div class="az-name">Turmeric Rice + Brazilian Beans + SW Salad</div><div class="az-desc">Full plate — golden yellow rice, seasoned black beans, and a fresh southwest salad</div></div>
     <div class="az-row"><div class="az-name">Tuscan Chicken Pasta</div><div class="az-desc">Sun-dried tomato, heavy cream, wilted spinach, and parmesan</div></div>
 
@@ -2411,7 +2043,7 @@ footer {
 
     <div class="az-letter-head">W</div>
     <div class="az-row"><div class="az-name">White Chicken Chili</div><div class="az-desc">Creamy, mild, comforting white chili with cannellini beans and green chiles</div></div>
-    <div class="az-row"><div class="az-name">World Peace Cookies</div><div class="az-desc">Dorie Greenspan's famous chocolate sablés — buttery, crisp, deeply chocolatey</div></div>
+    <div class="az-row"><div class="az-name">World Peace Cookies</div><div class="az-desc">Famous chocolate sablés — buttery, crisp, deeply chocolatey</div></div>
 
     <div class="az-letter-head">Z</div>
     <div class="az-row"><div class="az-name">Zuppa Toscana</div><div class="az-desc">Sausage, kale, and potato soup in a creamy parmesan broth</div></div>
@@ -2420,15 +2052,18 @@ footer {
 
 </div>
 
-<footer>
-  <div class="footer-copy">© 2026 Extra Extra Garlic · extraextragarlic.com</div>
+</main>
+<footer class="site-foot on-dark">
+  <div class="row"><div class="big">Cook something.</div>
+  <ul><li><a href="index.html">Home</a></li><li><a href="recipes.html#full_meals">Meals</a></li><li><a href="recipes.html#desserts">Desserts</a></li></ul></div>
+  <small>&copy; 2026 Extra Extra Garlic. Not affiliated with any restaurant or brand named on this site.</small>
 </footer>
 
 <script>
 // Slugs that have full recipe pages in DRC_recipes_v13.html
 const LIVE_SLUGS = new Set([
-  'authentic-mexican-rice','biscoff-cookies','blueberry-muffins','blueberry-pop-tarts',
-  'bolognese','browned-butter-cookies','buttermilk-breakfast','cafe-rio-dressing',
+  'authentic-mexican-rice','speculoos-cookie-butter-cookies','blueberry-muffins','blueberry-pop-tarts',
+  'bolognese','browned-butter-cookies','buttermilk-breakfast','tomatillo-ranch-dressing',
   'charred-poblano-black-bean-salad','chicken-burritos','chicken-marsala','chicken-vindaloo',
   'chipotle-barbacoa','cinnamon-rolls-brown-butter','coconut-lime-chicken',
   'creamy-garlic-chicken-pasta','crew-bbq-sauce','crockpot-meatballs','detroit-pizza',
@@ -2441,7 +2076,7 @@ const LIVE_SLUGS = new Set([
   'short-rib-ragu','shredded-beef-tacos','sourdough-cinnamon-roll-focaccia',
   'italian-herb-sourdough-rolls','sourdough-english-muffins',
   'spicy-vodka-pasta','texas-pulled-pork',
-  'toffee-chocolate-chip-cookies','torchys-queso','turmeric-rice-combo','tuscan-chicken-pasta',
+  'toffee-chocolate-chip-cookies','roasted-poblano-queso','turmeric-rice-combo','tuscan-chicken-pasta',
   'white-chicken-chili','world-peace-cookies',
   // New recipes added this session
   'cheesy-black-beans','creamy-black-beans','chipotle-black-beans','egg-chicken-salad','vanilla-bundt','buttermilk-pancakes','pesto-chicken','potroast','halal-cart-bowl','bbq-grilled-chicken','buffalo-chickpea-salad','carnitas','chuck-sandwich',
@@ -2450,13 +2085,13 @@ const LIVE_SLUGS = new Set([
   'halal-garlic-sauce','harissa-chicken','mexicanbowl','orangesauce','padthai',
   'penne','ranch','sinner-v2','smashburger','vinaigrette','zuppatoscana',
   // Batch 30 recipes
-  'sourdough-brown-rolls','honey-butter-rolls','bakery-choc-chip-cookies','mini-key-lime-pies',
-  'parmesan-herb-sourdough-rolls','pad-kee-mao','beef-birria','carne-guisada-crockpot',
+  'sourdough-brown-rolls','honey-butter-rolls','bakery-choc-chip-cookies','jumbo-gooey-choc-chip-cookies','mini-key-lime-pies',
+  'parmesan-herb-sourdough-rolls','garlic-parmesan-sourdough-pull-apart-rolls','pad-kee-mao','beef-birria','carne-guisada-crockpot',
   'carne-guisada-stovetop','salsa-roja','lemongrass-chicken-carrot-salad','cinnamon-honey-butter',
   'pecan-pie-cheesecake','pepper-chicken','thai-basil-chicken','crockpot-pollo-guisado',
   'sourdough-choc-chip-cookies','chicken-pad-see-ew','chicken-chili-verde','lomo-saltado',
   'crispy-beef-stir-fry','caramelized-onion-chicken-pasta','peruvian-chicken-coconut-rice',
-  'classic-choc-chip-cookies','raspberry-cream-cheese-pie','soft-sugar-cookies','caramel-apples','chewy-snickerdoodle-cookies','blueberry-white-chocolate-cookies','bakery-blueberry-muffins','salsa-cascabel','mustard-bbq-sauce'
+  'classic-choc-chip-cookies','raspberry-cream-cheese-pie','soft-sugar-cookies','caramel-apples','chewy-snickerdoodle-cookies','blueberry-white-chocolate-cookies','bakery-blueberry-muffins','double-chocolate-rolls','salsa-cascabel','mustard-bbq-sauce','spicy-coconut-curry-chicken-rice-bowl'
 ]);
 
 function toggleExpand(row) {
@@ -2508,8 +2143,7 @@ function toggleExpand(row) {
         try {
           const doc = iframe.contentDocument || iframe.contentWindow.document;
           // Hide the back button inside the iframe since we're inline
-          const backBtn = doc.querySelector('.back-btn');
-          if (backBtn) backBtn.style.display = 'none';
+          doc.querySelectorAll('.back-btn').forEach(function(b){ b.style.setProperty('display', 'none', 'important'); });
           // Resize to content height
           function resize() {
             const h = doc.documentElement.scrollHeight;
@@ -2667,15 +2301,34 @@ function clearSearch() {
   input.focus();
 }
 // open the tab named in the URL hash (e.g. recipes.html#desserts)
-window.addEventListener('DOMContentLoaded', function () {
-  const t = location.hash.replace('#', '');
-  if (!t || !document.getElementById('section-' + t)) return;
+function applyHash() {
+  const t = location.hash.replace('#', '') || 'all';
+  if (!document.getElementById('section-' + t)) return;
+  currentTab = t;
   activeFilter = t;
+  document.getElementById('searchInput').value = '';
+  document.getElementById('searchClear').classList.remove('visible');
+  document.getElementById('searchResultsBar').classList.remove('visible');
+  document.getElementById('searchResultsWrap').style.display = 'none';
+  document.getElementById('mainRecipesWrap').style.display = '';
   document.querySelectorAll('.recipe-section').forEach(s => s.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', (b.getAttribute('onclick') || '').includes("'" + t + "'")));
   document.getElementById('section-' + t).classList.add('active');
-  document.querySelectorAll('.filter-chip').forEach(c => c.classList.toggle('active', c.getAttribute('data-filter') === t));
+}
+
+window.addEventListener('DOMContentLoaded', function () {
+  const total = document.querySelectorAll('#section-all .recipe-row').length;
+  document.getElementById('recipeCount').textContent = total + ' recipes';
+  // say it in words when a recipe page is not written yet
+  document.querySelectorAll('#mainRecipesWrap .recipe-row').forEach(function (row) {
+    if (!LIVE_SLUGS.has(row.getAttribute('data-slug'))) {
+      const meta = row.querySelector('.rr-meta');
+      if (meta) meta.insertAdjacentHTML('beforeend', '<span class="soon">Coming soon</span>');
+    }
+  });
+  applyHash();
 });
+window.addEventListener('hashchange', applyHash);
 </script>
 </body>
 </html>

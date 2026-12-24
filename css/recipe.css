@@ -1,0 +1,173 @@
+/* Extra Extra Garlic: recipe page.  Loads after css/egg.css (tokens, focus ring, .btn, nav, footer).
+   Rules are scoped with .recipe-page so they win over the legacy rules still in the page, with
+   !important kept only where the legacy markup carries inline styles. */
+
+html,body{background:var(--white)}
+body{color:var(--ink);font:500 1.0625rem/1.6 var(--font-body)}
+
+/* the old vault chrome is not part of this design */
+.nav-bar,.overlay,.sidebar,.vault-hero,.site-search-overlay,.rp-hero,.rp-hero-emoji,.equip-icon,.rp-photo-note,
+#rat-cursor,#rat-label,#cat-tabs,#cross-file-notice,#suggest-section,.pipe-divider,#float-copy-btn,
+#list-view>:not(.recipe-page):not(.page-wrap){display:none!important}
+.page-wrap{padding:0!important;margin:0!important;max-width:none!important;background:none!important}
+
+/* legacy bare nav{} rule must not touch the site header */
+.site-nav nav{position:static!important;height:auto!important;padding:0!important;background:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:0!important;display:block!important;z-index:auto!important}
+
+/* inside the list page the recipe is framed, so no site chrome */
+.framed .site-nav,.framed .site-foot,.framed .back-btn{display:none!important}
+
+.recipe-page{background:var(--white)!important;color:var(--ink)!important;padding:0 0 clamp(40px,6vw,88px)!important;margin:0!important}
+.recipe-page *{text-shadow:none!important}
+.recipe-page em,.recipe-page i{font-style:normal!important}
+
+.recipe-page .back-btn{display:inline-flex!important;align-items:center;gap:.5em;width:fit-content!important;max-width:calc(100% - 2*var(--gutter));
+  margin:28px 0 0 var(--gutter)!important;padding:.55em 0!important;background:none!important;border:0!important;border-radius:0!important;
+  font:700 .9rem/1 var(--font-body)!important;letter-spacing:.02em;text-transform:none;color:var(--ink)!important;white-space:nowrap;cursor:pointer;text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+.recipe-page .back-btn:hover{color:var(--tomato-deep)!important}
+
+/* ---------- header ---------- */
+.recipe-page .rp-header{max-width:var(--maxw)!important;margin:0 auto!important;padding:clamp(20px,4vw,48px) var(--gutter) clamp(24px,4vw,44px)!important;
+  display:grid!important;grid-template-columns:minmax(0,1.7fr) minmax(260px,1fr)!important;gap:clamp(24px,4vw,64px)!important;align-items:start;background:none!important;border:0!important}
+.recipe-page .rp-eyebrow{display:none!important}
+.recipe-page .rp-title{font:400 clamp(2.4rem,6.4vw,5.2rem)/.98 var(--font-display)!important;letter-spacing:-.01em!important;text-transform:none!important;
+  color:var(--ink)!important;margin:0 0 .35em!important;text-wrap:balance;overflow-wrap:anywhere}
+.recipe-page .rp-voice{font:500 1.15rem/1.6 var(--font-body)!important;color:var(--ink-soft)!important;max-width:58ch;margin:0 0 1.2em!important}
+.recipe-page .rp-voice{border:0!important;padding:0!important}
+.recipe-page .rp-voice strong{color:var(--ink)!important;font-weight:700}
+.recipe-page .rp-meta{display:flex!important;flex-wrap:wrap;gap:8px!important;margin:0!important}
+.recipe-page .rp-meta-item{background:var(--sun-tint)!important;color:var(--ink)!important;border:0!important;border-radius:0!important;padding:.55em .9em!important;
+  font:600 .875rem/1.2 var(--font-body)!important;white-space:normal}
+.recipe-page .rp-meta-item strong{font-weight:700!important;color:inherit!important}
+
+.recipe-page .rp-stats{background:var(--sun)!important;border:0!important;border-radius:0!important;box-shadow:var(--shadow-on-sun)!important;overflow:hidden}
+.recipe-page .rp-stats-head{background:none!important;color:var(--ink)!important;font:600 .8rem/1 var(--font-mono)!important;letter-spacing:.08em;text-transform:uppercase;padding:18px 20px 6px!important}
+.recipe-page .rp-stats-body{padding:4px 20px 16px!important;background:none!important}
+.recipe-page .rp-stat-row{display:flex!important;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0!important;background:none!important;border:0!important}
+.recipe-page .rp-stat-label{font:600 .8rem/1.3 var(--font-body)!important;color:var(--ink-soft)!important;text-transform:capitalize;letter-spacing:0}
+.recipe-page .rp-stat-val{font:600 .95rem/1.3 var(--font-body)!important;font-variant-numeric:slashed-zero tabular-nums;color:var(--ink)!important;text-align:right}
+.recipe-page .rp-stat-val.green,.recipe-page .green{color:var(--ink)!important}
+
+/* ---------- body ---------- */
+.recipe-page .rp-body{max-width:var(--maxw)!important;margin:0 auto!important;padding:clamp(8px,2vw,24px) var(--gutter) 0!important;
+  display:grid!important;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(28px,4vw,64px)!important;background:none!important}
+.recipe-page .rp-body>div:first-child{min-width:0;position:relative}
+.recipe-page .rp-sec-title{font:400 clamp(1.6rem,3vw,2.2rem)/1.05 var(--font-display)!important;letter-spacing:0!important;text-transform:none!important;color:var(--ink)!important;
+  margin:0 0 .6em!important;padding:0!important;background:none!important;border:0!important}
+.recipe-page .rp-sec-title::before,.recipe-page .rp-sec-title::after{content:none!important}
+
+.recipe-page .ing-copy-bar{position:absolute!important;top:0;right:0;display:flex!important;align-items:center;gap:8px;margin:0!important;padding:0!important;background:none!important;border:0!important;width:auto!important;z-index:2}
+.recipe-page .ing-copy-label{display:none!important}
+.recipe-page .ing-copy-bar>div{display:flex;gap:8px}
+.recipe-page .ing-uncheck-btn,.recipe-page .ing-copy-btn{font:700 .85rem/1 var(--font-body)!important;letter-spacing:.02em;text-transform:none;white-space:nowrap;
+  border-radius:0!important;padding:.8em 1.1em!important;cursor:pointer;border:0!important;transition:transform .16s var(--ease),background-color .16s var(--ease)}
+.recipe-page .ing-uncheck-btn{background:var(--sun-tint)!important;color:var(--ink)!important}
+.recipe-page .ing-copy-btn{background:var(--tomato)!important;color:var(--white)!important;box-shadow:var(--shadow-on-tomato)}
+.recipe-page .ing-copy-btn:hover{transform:translate(-1px,-1px)}
+.recipe-page .ing-uncheck-btn:hover{background:var(--sun)!important}
+.recipe-page .ing-copy-btn.copied{background:var(--ink)!important}
+
+.recipe-page .ing-group{background:var(--sun-tint)!important;border:0!important;border-radius:0!important;margin:0 0 16px!important;padding:6px 0 10px!important}
+.recipe-page .ing-group-head{font:600 .8rem/1 var(--font-mono)!important;letter-spacing:.08em;text-transform:uppercase;color:var(--tomato-deep)!important;
+  padding:14px 18px 8px!important;margin:0!important;background:none!important;border:0!important}
+.recipe-page .ing-group-head::before,.recipe-page .ing-group-head::after{content:none!important}
+.recipe-page .ing-check-row{display:flex!important;align-items:flex-start;gap:12px;padding:9px 18px!important;border:0!important;background:none!important;cursor:pointer;color:var(--ink)!important}
+.recipe-page .ing-check-row:hover{background:var(--white)!important}
+.recipe-page .ing-check-row input[type=checkbox]{appearance:none;-webkit-appearance:none;flex:none;width:20px;height:20px;margin:2px 0 0;border:2px solid var(--ink);border-radius:0;background:var(--white);cursor:pointer;display:grid;place-items:center}
+.recipe-page .ing-check-row input[type=checkbox]:checked{background:var(--tomato);border-color:var(--tomato)}
+.recipe-page .ing-check-row input[type=checkbox]:checked::after{content:"";width:10px;height:5px;border-left:2.5px solid var(--white);border-bottom:2.5px solid var(--white);transform:rotate(-45deg) translate(1px,-1px)}
+.recipe-page .ing-name{font:600 1rem/1.4 var(--font-body)!important;color:var(--ink)!important;flex:1;min-width:0;overflow-wrap:anywhere}
+.recipe-page .ing-name span{display:block;font:500 .85rem/1.4 var(--font-body)!important;color:var(--mute)!important;margin-top:2px}
+.recipe-page .ing-amt{margin-left:auto;font:600 .95rem/1.35 var(--font-mono)!important;font-variant-numeric:slashed-zero tabular-nums;font-feature-settings:"zero" 1;color:var(--ink)!important;
+  text-align:right;white-space:normal!important;max-width:46%;overflow-wrap:anywhere}
+.recipe-page .ing-amt .us{display:block;font:500 .8rem/1.3 var(--font-body);font-feature-settings:normal;color:var(--mute)}
+.recipe-page .ing-check-row.checked .ing-name,.recipe-page .ing-check-row.checked .ing-amt{text-decoration:line-through;color:var(--mute)!important}
+
+/* single-column recipes: ingredient groups sit side by side */
+.recipe-page .rp-body:not(:has(.rp-sidebar)){grid-template-columns:1fr!important;gap:8px!important}
+.recipe-page .rp-body:not(:has(.rp-sidebar))>div:first-child{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;align-items:start}
+.recipe-page .rp-body:not(:has(.rp-sidebar))>div:first-child>.rp-sec-title{grid-column:1/-1;padding-right:260px}
+.recipe-page .rp-body:not(:has(.rp-sidebar))>div:first-child .ing-group{margin:0!important}
+
+/* ---------- steps ---------- */
+.recipe-page .steps-wrap{margin-top:clamp(28px,4vw,48px)!important;padding:0!important;background:none!important;grid-column:1/-1}
+.recipe-page .step{display:grid!important;grid-template-columns:clamp(48px,7vw,84px) minmax(0,1fr);gap:0 clamp(12px,2vw,24px);padding:0 0 clamp(22px,3vw,34px)!important;margin:0!important;border:0!important;background:none!important;opacity:1!important;transform:none!important}
+.reveal{opacity:1!important;transform:none!important}
+.recipe-page .step-num{grid-row:1/span 3;font:400 clamp(2rem,5vw,3.6rem)/.95 var(--font-display)!important;font-variant-numeric:slashed-zero;color:var(--tomato)!important;
+  background:none!important;border:0!important;width:auto!important;height:auto!important;border-radius:0!important;display:block!important;padding:0!important;margin:0!important}
+.recipe-page .step-title{font:700 1.2rem/1.25 var(--font-body)!important;text-transform:none!important;letter-spacing:0!important;color:var(--ink)!important;margin:0 0 .35em!important}
+.recipe-page .step-title::before{content:none!important}
+.recipe-page .step-text{font:500 1.0625rem/1.7 var(--font-body)!important;color:var(--ink-soft)!important;margin:0!important;max-width:68ch}
+.recipe-page .step-text strong,.recipe-page .step-text b{color:var(--ink)!important;font-weight:700}
+.recipe-page .step-tip{max-width:68ch;margin:.9em 0 0!important;padding:.85em 1.1em!important;background:var(--tomato-tint)!important;border:0!important;border-radius:0!important;
+  font:500 .975rem/1.6 var(--font-body)!important;color:var(--ink)!important}
+.recipe-page .step-tip::before{content:"Heads up: ";font-weight:700;color:var(--tomato-deep)}
+.recipe-page .step-tip strong{color:var(--ink)!important}
+
+/* ---------- sidebar ---------- */
+.recipe-page .rp-sidebar{display:flex!important;flex-direction:column;gap:16px;min-width:0}
+.recipe-page .sc{background:var(--sun-tint)!important;border:0!important;border-radius:0!important;margin:0!important}
+.recipe-page .sc-head{font:600 .8rem/1 var(--font-mono)!important;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)!important;padding:16px 18px 6px!important;background:none!important;border:0!important}
+.recipe-page .sc-head::before,.recipe-page .sc-head::after{content:none!important}
+.recipe-page .sc-body{padding:4px 18px 16px!important;background:none!important}
+.recipe-page .sc-row{display:flex;justify-content:space-between;gap:12px;padding:7px 0!important;border:0!important}
+.recipe-page .sc-label{font:600 .85rem/1.3 var(--font-body)!important;color:var(--ink-soft)!important;text-transform:capitalize;letter-spacing:0}
+.recipe-page .sc-val{font:600 .95rem/1.3 var(--font-body)!important;font-variant-numeric:slashed-zero tabular-nums;color:var(--ink)!important;text-align:right}
+.recipe-page .sc-note{font:500 .95rem/1.6 var(--font-body)!important;color:var(--ink-soft)!important;margin:8px 0 0!important}
+.recipe-page .tag-list{display:flex;flex-wrap:wrap;gap:6px}
+.recipe-page .tag{background:var(--white)!important;color:var(--ink)!important;border:0!important;border-radius:0!important;padding:.35em .7em!important;font:600 .8rem/1.2 var(--font-body)!important;text-transform:none!important;letter-spacing:0}
+
+/* ---------- tabs (older pages) ---------- */
+.recipe-page .rp-tabs{max-width:var(--maxw)!important;margin:clamp(28px,4vw,48px) auto 0!important;padding:0 var(--gutter)!important;display:flex!important;flex-wrap:wrap;gap:6px!important;background:none!important;border:0!important}
+.recipe-page .rp-tab,.recipe-page .rp-tab-btn{font:700 .95rem/1 var(--font-body)!important;letter-spacing:0;text-transform:none;white-space:nowrap;padding:.8em 1.1em!important;border:0!important;border-radius:0!important;background:var(--sun-tint)!important;color:var(--ink)!important;cursor:pointer;margin:0!important}
+.recipe-page .rp-tab:hover,.recipe-page .rp-tab-btn:hover{background:var(--sun)!important}
+.recipe-page .rp-tab.active,.recipe-page .rp-tab-btn.active{background:var(--ink)!important;color:var(--white)!important;box-shadow:none}
+.recipe-page .rp-tabs+div{max-width:var(--maxw)!important;margin:0 auto!important;padding:24px var(--gutter) 24px!important}
+.recipe-page .rp-tab-panel{background:none!important;color:var(--ink)!important}
+.recipe-page .sub-row{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.4fr);gap:12px;align-items:baseline;padding:12px 0!important;background:none!important;border:0!important}
+.recipe-page .sub-row+.sub-row{border-top:0!important}
+.recipe-page .sub-original{font:700 1rem/1.4 var(--font-body)!important;color:var(--ink)!important}
+.recipe-page .sub-arrow{color:var(--tomato)!important;font-weight:700;text-align:center}
+.recipe-page .sub-options{font:500 1rem/1.5 var(--font-body)!important;color:var(--ink-soft)!important}
+.recipe-page .equip-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.recipe-page .equip-item{display:block!important;background:var(--sun-tint)!important;border:0!important;border-radius:0!important;padding:14px 16px!important}
+.recipe-page .equip-name{font:700 1rem/1.3 var(--font-body)!important;color:var(--ink)!important}
+.recipe-page .equip-required{display:inline-block;margin-left:8px;font:700 .75rem/1.2 var(--font-body)!important;letter-spacing:0;text-transform:none;color:var(--white)!important;background:var(--tomato)!important;border:0!important;padding:.2em .55em;border-radius:0!important}
+.recipe-page .equip-note{font:500 .9rem/1.5 var(--font-body)!important;color:var(--mute)!important;margin-top:4px}
+.recipe-page .lo-panel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.recipe-page .lo-panel-card{background:var(--sun-tint)!important;border:0!important;border-radius:0!important;padding:16px!important}
+.recipe-page .lo-panel-label{font:600 .8rem/1.2 var(--font-mono)!important;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)!important;margin-bottom:6px}
+.recipe-page .lo-panel-label svg{display:none}
+.recipe-page .lo-panel-val{font:400 1.6rem/1.1 var(--font-display)!important;color:var(--ink)!important}
+.recipe-page .lo-panel-note{font:500 .95rem/1.55 var(--font-body)!important;color:var(--ink-soft)!important}
+.recipe-page .healthy-tip,.recipe-page [class*=healthy-tip]{background:var(--tomato-tint)!important;border:0!important;border-radius:0!important;color:var(--ink)!important}
+
+/* leftovers carrying inline styles from the old dark theme */
+.recipe-page [style*="245,242,237"],.recipe-page [style*="#F5F2ED"]{color:var(--ink)!important}
+.recipe-page button[style*="concrete"]{background:var(--sun-tint)!important;border:0!important;border-radius:0!important;color:var(--ink)!important;font:700 .85rem/1 var(--font-body)!important;white-space:nowrap;letter-spacing:0!important}
+.recipe-page button[style*="concrete"]:hover{background:var(--sun)!important}
+.recipe-page [style*="uppercase"][style*="IBM Plex"],.recipe-page [style*="uppercase"][style*="#B01818"],.recipe-page [style*="uppercase"][style*="var(--amber)"]{color:var(--tomato-deep)!important;font-family:var(--font-body)!important;font-weight:700!important}
+.recipe-page [style*="rgba(176,24,24,0.05)"]{background:var(--tomato-tint)!important;border:0!important;color:var(--ink)!important}
+.recipe-page [style*="#2E6B2E"],.recipe-page [style*="#8B6200"]{color:var(--ink)!important}
+.recipe-page a{color:var(--tomato-deep);text-underline-offset:.2em}
+.recipe-page svg[style*="inline-block"]{display:none}
+.recipe-page img{max-width:100%;height:auto}
+
+/* nothing may scroll sideways */
+.recipe-page,.recipe-page .rp-body,.recipe-page .rp-header{max-width:100%;overflow-wrap:break-word}
+.recipe-page table{display:block;max-width:100%;overflow-x:auto}
+
+@media (max-width:860px){
+  .recipe-page .rp-header{grid-template-columns:1fr!important}
+  .recipe-page .rp-body{grid-template-columns:1fr!important}
+  .recipe-page .ing-copy-bar{position:static!important;justify-content:flex-start;margin:0 0 14px!important}
+  .recipe-page .rp-body:not(:has(.rp-sidebar))>div:first-child>.rp-sec-title{padding-right:0}
+  .recipe-page .lo-panel-grid{grid-template-columns:1fr}
+  .recipe-page .sub-row{grid-template-columns:1fr;gap:2px}
+  .recipe-page .sub-arrow{display:none}
+}
+@media (max-width:480px){
+  .recipe-page .ing-amt{max-width:52%}
+  .recipe-page .ing-check-row{padding:9px 14px!important}
+}
+@media (prefers-reduced-motion:reduce){.recipe-page *{transition:none!important}}
