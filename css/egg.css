@@ -49,7 +49,7 @@ blockquote{text-indent:-.45em}
 .skip:focus{top:12px}
 /* site navigation: three links */
 .site-nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:clamp(14px,2vw,22px) var(--gutter);background:var(--tomato);color:var(--white)}
-.brand{font:400 clamp(1rem,2.2vw,1.35rem)/1 var(--font-display);text-decoration:none;white-space:nowrap;letter-spacing:.01em}
+.brand{font:400 clamp(1.45rem,3.6vw,2.1rem)/1 var(--font-display);text-decoration:none;white-space:nowrap;letter-spacing:.01em}
 .site-nav ul{display:flex;gap:clamp(14px,3vw,40px);list-style:none}
 .site-nav a.l{text-decoration:none;font-weight:700;font-size:clamp(.9rem,1.6vw,1.05rem);white-space:nowrap;padding:.4em 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 3px no-repeat;transition:background-size .2s var(--ease)}
 .site-nav a.l:hover,.site-nav a.l[aria-current]{background-size:100% 3px}

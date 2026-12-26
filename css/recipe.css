@@ -176,3 +176,23 @@ body{color:var(--ink);font:500 1.0625rem/1.6 var(--font-body)}
 .recipe-page .avoid-banner small{display:block;margin-top:4px;font:600 .95rem/1.4 var(--font-body)}
 .recipe-page .ing-check-row.avoid-hit{box-shadow:inset 5px 0 0 var(--sun)}
 .recipe-page .avoid-swap{display:block;margin-top:4px;font:700 .95rem/1.4 var(--font-body);color:var(--tomato-deep)}
+/* Equipment needed */
+.recipe-page .eq-need{margin:0 0 28px}
+.recipe-page .eq-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.recipe-page .eq-item{background:var(--sun-tint);padding:14px 18px;color:var(--ink)}
+.recipe-page .eq-name{font:700 1.1rem/1.3 var(--font-body);color:var(--ink)}
+.recipe-page .eq-note{font:500 1rem/1.5 var(--font-body);color:var(--ink-soft);margin-top:2px}
+.recipe-page .eq-alt{font:500 1rem/1.5 var(--font-body);color:var(--ink);margin-top:8px}
+.recipe-page .eq-alt b{font-weight:700}
+.recipe-page .eq-brand{font:600 .95rem/1.4 var(--font-mono);color:var(--tomato-deep);margin-top:8px}
+.recipe-page .ing-head{position:relative}
+/* Pairs well with */
+.recipe-page .pair-section{max-width:1100px;margin:0 auto;padding:8px clamp(20px,4vw,56px) 60px}
+.recipe-page .pair-block{margin:0 0 22px}
+.recipe-page .pair-head{font:600 .85rem/1 var(--font-mono)!important;letter-spacing:.08em;text-transform:uppercase;color:var(--tomato-deep)!important;margin:0 0 12px!important}
+.recipe-page .pair-links,.recipe-page .pair-ideas{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.recipe-page .pair-btn{font:700 1rem/1.2 var(--font-body)!important;color:var(--ink)!important;background:var(--sun)!important;border:0!important;border-radius:0!important;padding:.7em 1em!important;cursor:pointer;text-align:left;letter-spacing:0!important;text-transform:none!important;transition:background-color .15s var(--ease)}
+.recipe-page .pair-btn:hover{background:var(--sun-tint)!important}
+.recipe-page .pair-btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.recipe-page .pair-ideas li{font:600 1rem/1.3 var(--font-body);color:var(--ink);background:var(--sun-tint);padding:.6em .9em}
+.recipe-page .rp-tab-panel .pair-block:last-child{margin-bottom:0}
