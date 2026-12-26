@@ -1,0 +1,26 @@
+.std{max-width:46rem;margin:0 auto;padding:clamp(32px,6vw,80px) var(--gutter) clamp(48px,8vw,110px);display:grid;gap:clamp(36px,6vw,64px)}
+.std-sec h2{font:400 clamp(1.8rem,4.4vw,2.8rem)/1.05 var(--font-display);color:var(--ink);margin:0 0 .5em;text-wrap:balance}
+.std-sec p{font:500 1.15rem/1.65 var(--font-body);color:var(--ink);max-width:62ch;margin:0 0 1em}
+.std-list{list-style:none;margin:0 0 1.2em;padding:0;display:grid;gap:10px;max-width:62ch}
+.std-list li{font:500 1.1rem/1.5 var(--font-body);background:var(--sun-tint);padding:.8em 1em;color:var(--ink)}
+.std-note{background:var(--sun);padding:.9em 1.1em;font-weight:600!important}
+.std-tag{display:inline-block;font:700 .8rem/1 var(--font-body);background:var(--sun);color:var(--ink);padding:.3em .55em;white-space:nowrap}
+.std-back{margin:0}
+.std-back a{color:var(--ink);font-weight:700}
+.std-gear{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-width:62ch}
+.std-gear li{display:grid;gap:.3em;background:var(--sun-tint);padding:.9em 1.1em;color:var(--ink)}
+.std-gear b{font:700 1.15rem/1.3 var(--font-body)}
+.std-gear span{font:500 1.05rem/1.5 var(--font-body)}
+.std-gear a{display:inline-block;margin-top:.5em;font-weight:700;color:var(--ink);text-underline-offset:.2em}
+.std-h3{font:700 .85rem/1.2 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--tomato-deep);margin:1.6em 0 .7em}
+.std-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.std-chips li{display:flex;flex-direction:column;gap:2px;background:var(--sun-tint);padding:.6em .9em;color:var(--ink)}
+.std-chips b{font:700 1rem/1.25 var(--font-body)}
+.std-chips span{font:500 .85rem/1.3 var(--font-body);color:var(--ink-soft)}
+.std-steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:10px;max-width:62ch}
+.std-steps li{counter-increment:s;position:relative;display:block;background:var(--sun-tint);padding:.8em 1em .8em 3.2rem;font:500 1.1rem/1.5 var(--font-body);color:var(--ink)}
+.std-steps li::before{content:counter(s);position:absolute;left:1rem;top:.7em;font:400 1.5rem/1 var(--font-display);color:var(--tomato)}
+.std-sec p a{color:var(--ink);font-weight:700}
+.std-chips + p{margin-top:1.2em}
+.std-core{background:var(--sun-tint);padding:.8em 1em;margin:0 0 1.4em}
+.std-core b{background:var(--sun);padding:.1em .45em;margin-right:.3em}
