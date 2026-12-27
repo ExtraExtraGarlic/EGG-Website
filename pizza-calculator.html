@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pizza Dough Calculator | Extra Extra Garlic</title>
+<meta name="description" content="Pick your pizza size, how many you are making and how long the dough ferments. Get exact flour, water, salt and yeast in grams and cups.">
+<link rel="canonical" href="https://extraextragarlic.com/pizza-calculator.html">
+<meta name="theme-color" content="#1F3D31">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Extra Garlic">
+<meta property="og:title" content="Pizza Dough Calculator | Extra Extra Garlic">
+<meta property="og:description" content="Pick your pizza size, how many you are making and how long the dough ferments. Get exact flour, water, salt and yeast in grams and cups.">
+<meta property="og:url" content="https://extraextragarlic.com/pizza-calculator.html">
+<meta property="og:image" content="https://extraextragarlic.com/images/og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Peeled garlic cloves on a yellow background under the words Extra Extra Garlic">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pizza Dough Calculator | Extra Extra Garlic">
+<meta name="twitter:description" content="Pick your pizza size, how many you are making and how long the dough ferments. Get exact flour, water, salt and yeast in grams and cups.">
+<meta name="twitter:image" content="https://extraextragarlic.com/images/og-preview.jpg">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/egg.css">
+<link rel="stylesheet" href="css/list.css">
+<link rel="stylesheet" href="css/pizza-calc.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-nav on-tomato">
+  <a class="brand" href="index.html">Extra Extra Garlic</a>
+  <nav aria-label="Main"><ul>
+    <li><a class="l" href="recipes.html">Recipes</a></li>
+    <li><a class="l" href="recipes.html#full_meals">Meals</a></li><li><a class="l" href="recipes.html#sides">Sides</a></li><li><a class="l" href="recipes.html#pizza">Pizza</a></li>
+    <li><a class="l" href="recipes.html#breakfast">Breakfast</a></li>
+    <li><a class="l" href="recipes.html#desserts">Desserts</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<div class="page-head g-tomato on-dark"><div class="page-head-in">
+  <h1>Pizza Dough Calculator</h1>
+  <div class="header-count"><span>Exact amounts for any size</span></div>
+</div></div>
+
+<div class="pc">
+  <p class="pc-intro">Choose what you are making and get weights in grams, with cups and spoons beside them. Amounts update as you change anything. Weigh your flour and water on a scale for the best dough.</p>
+
+  <div class="pc-tabs" role="tablist" aria-label="Calculator">
+    <button class="pc-tab" role="tab" id="t-regular" aria-controls="pc-regular" aria-selected="true" type="button">Pizza</button>
+    <button class="pc-tab" role="tab" id="t-deep" aria-controls="pc-deep" aria-selected="false" tabindex="-1" type="button">Deep Dish Pan</button>
+    <button class="pc-tab" role="tab" id="t-freeze" aria-controls="pc-freeze" aria-selected="false" tabindex="-1" type="button">Freeze &amp; Thaw</button>
+  </div>
+
+  <section class="pc-panel" id="pc-regular" role="tabpanel" aria-labelledby="t-regular">
+    <h2>Round pizza</h2>
+    <div class="pc-form">
+      <div class="pc-field"><label for="reg-size">Pizza size</label><select id="reg-size"><option value="10">10 inch</option><option value="12" selected>12 inch</option><option value="14">14 inch</option><option value="16">16 inch</option><option value="18">18 inch</option></select></div>
+      <div class="pc-field"><label for="reg-count">How many</label><input type="number" id="reg-count" value="1" min="1" max="20" inputmode="numeric"></div>
+      <div class="pc-field"><label for="reg-thick">Thickness</label><select id="reg-thick"><option value="thin">Thin</option><option value="medium" selected>Medium</option><option value="thick">Thick</option></select></div>
+      <div class="pc-field"><label for="reg-hyd">Hydration</label><select id="reg-hyd"><option value="60">60%, crispier</option><option value="65" selected>65%, balanced</option><option value="70">70%, chewier</option></select></div>
+      <div class="pc-field"><label for="reg-ferm">Ferment</label><select id="reg-ferm"><option value="same">Same day</option><option value="one" selected>Overnight</option><option value="multi">2 to 4 days</option></select></div>
+      <div class="pc-field"><span class="pc-lab">Gluten free</span><label class="pc-check"><input type="checkbox" id="reg-gf"> <span>Gluten-free flour, more water</span></label></div>
+    </div>
+    <div class="pc-res" id="reg-out" aria-live="polite"></div>
+  </section>
+
+  <section class="pc-panel" id="pc-deep" role="tabpanel" aria-labelledby="t-deep" hidden>
+    <h2>Deep dish and Detroit pan</h2>
+    <div class="pc-form">
+      <div class="pc-field"><label for="dd-pan">Pan size</label><select id="dd-pan"><option value="8x10">8 x 10 inch</option><option value="10x14" selected>10 x 14 inch</option><option value="round8">8 inch round</option><option value="round10">10 inch round</option><option value="round12">12 inch round</option></select></div>
+      <div class="pc-field"><label for="dd-count">How many pans</label><input type="number" id="dd-count" value="1" min="1" max="10" inputmode="numeric"></div>
+      <div class="pc-field"><label for="dd-thick">Dough thickness</label><select id="dd-thick"><option value="standard" selected>Standard Detroit</option><option value="thick">Extra thick</option></select></div>
+      <div class="pc-field"><label for="dd-hyd">Hydration</label><select id="dd-hyd"><option value="70">70%, easier to handle</option><option value="75" selected>75%, airy and crisp</option></select></div>
+    </div>
+    <div class="pc-res" id="dd-out" aria-live="polite"></div>
+  </section>
+
+  <section class="pc-panel" id="pc-freeze" role="tabpanel" aria-labelledby="t-freeze" hidden>
+    <h2>Freeze and thaw pizza dough</h2>
+    <div class="pc-box"><h3>Freezing</h3>
+      <p><b>1. Make the dough all the way.</b> Mix it, let it rise once, then shape it into individual dough balls.</p>
+      <p><b>2. Coat in olive oil.</b> A light coat on each ball stops freezer burn and a dry skin.</p>
+      <p><b>3. Seal it.</b> Put each ball in an oiled glass or stainless steel container with a lid. Write the date and size on it.</p>
+      <p><b>4. Freeze right away.</b> Use the coldest part of the freezer. It keeps for up to 3 months. After that the yeast weakens and the dough rises less.</p>
+    </div>
+    <div class="pc-box"><h3>Thawing</h3>
+      <p><b>Overnight (best).</b> Move the dough to the fridge the night before and let it thaw slowly for 8 to 12 hours. Take it out 1 to 2 hours before using so it comes to room temperature.</p>
+      <p><b>Same day.</b> Put the frozen dough in an oiled glass or stainless steel bowl, cover it and leave it on the counter for 4 to 6 hours, until thawed and a little puffy.</p>
+      <p><b>Deep dish and Detroit.</b> After thawing, press the dough into the oiled pan, cover it and rest 30 to 60 minutes before topping. It needs the time to relax into the corners.</p>
+      <p><b>Signs it is ready.</b> The dough is at room temperature, slightly puffy, and springs back slowly when poked. If it tears when you stretch it, give it 20 more minutes.</p>
+      <p><b>Never microwave to thaw.</b> It kills the yeast and gives you flat, dense pizza. Always thaw slowly.</p>
+    </div>
+  </section>
+
+  <p class="pc-fine">Pizza amounts are worked out from the size and thickness you pick. Cups and spoons are close estimates, so weigh when you can. Salt is measured as fine salt, and yeast as instant yeast. <a class="pc-link" href="recipes.html#pizza">See the pizza recipes</a>.</p>
+</div>
+</main>
+
+<footer class="site-foot on-dark">
+  <div class="row"><div class="big">Cook something.</div>
+  <ul><li><a href="index.html">Home</a></li><li><a href="recipes.html#full_meals">Meals</a></li><li><a href="recipes.html#sides">Sides</a></li><li><a href="recipes.html#pizza">Pizza</a></li><li><a href="recipes.html#breakfast">Breakfast</a></li><li><a href="recipes.html#desserts">Desserts</a></li><li><a href="pantry-picker.html">Pantry Picker</a></li><li><a href="pizza-calculator.html" aria-current="page">Pizza Calculator</a></li><li><a href="standards.html">House rules</a></li></ul></div>
+  <small>&copy; 2026 Extra Extra Garlic. Not affiliated with any restaurant or brand named on this site.</small>
+</footer>
+<script src="js/pizza-calc.js"></script>
+</body>
+</html>
