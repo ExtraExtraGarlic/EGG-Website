@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pantry Picker | Extra Extra Garlic</title>
+<meta name="description" content="Type what you have in your pantry and fridge. Pantry Picker shows the recipes you can make and exactly what each one is missing.">
+<link rel="canonical" href="https://extraextragarlic.com/pantry-picker.html">
+<meta name="theme-color" content="#1F3D31">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Extra Garlic">
+<meta property="og:title" content="Pantry Picker | Extra Extra Garlic">
+<meta property="og:description" content="Type what you have in your pantry and fridge. Pantry Picker shows the recipes you can make and exactly what each one is missing.">
+<meta property="og:url" content="https://extraextragarlic.com/pantry-picker.html">
+<meta property="og:image" content="https://extraextragarlic.com/images/og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Peeled garlic cloves on a yellow background under the words Extra Extra Garlic">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pantry Picker | Extra Extra Garlic">
+<meta name="twitter:description" content="Type what you have in your pantry and fridge. Pantry Picker shows the recipes you can make and exactly what each one is missing.">
+<meta name="twitter:image" content="https://extraextragarlic.com/images/og-preview.jpg">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/egg.css">
+<link rel="stylesheet" href="css/list.css">
+<link rel="stylesheet" href="css/pantry.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-nav on-tomato">
+  <a class="brand" href="index.html">Extra Extra Garlic</a>
+  <nav aria-label="Main"><ul>
+    <li><a class="l" href="recipes.html">Recipes</a></li>
+    <li><a class="l" href="recipes.html#full_meals">Meals</a></li><li><a class="l" href="recipes.html#sides">Sides</a></li><li><a class="l" href="recipes.html#pizza">Pizza</a></li>
+    <li><a class="l" href="recipes.html#breakfast">Breakfast</a></li>
+    <li><a class="l" href="recipes.html#desserts">Desserts</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<div class="page-head g-tomato on-dark"><div class="page-head-in">
+  <h1>Pantry Picker</h1>
+  <div class="header-count"><span>Cook with what you have</span></div>
+</div></div>
+
+<div class="pk">
+  <section class="pk-panel" aria-labelledby="pk-h">
+    <h2 id="pk-h">What do you have?</h2>
+    <p class="pk-help">Start with meats and main ingredients. Add anything else you like. Separate items with commas.</p>
+    <form class="pk-form" id="pk-form" autocomplete="off">
+      <label class="pk-label" for="pk-input">Add an ingredient</label>
+      <div class="pk-row">
+        <input id="pk-input" type="text" placeholder="Chicken thighs, rice, heavy cream" enterkeyhint="done">
+        <button class="btn pk-add" type="submit">Add</button>
+      </div>
+    </form>
+
+    <h3 class="pk-h3">Tap to add</h3>
+    <div class="pk-quick" id="pk-quick" role="group" aria-label="Common ingredients"></div>
+
+    <h3 class="pk-h3">Your list <span id="pk-count" class="pk-count"></span></h3>
+    <ul class="pk-mine" id="pk-mine" aria-live="polite"></ul>
+    <p class="pk-empty" id="pk-empty">Nothing yet. Add what you have above.</p>
+    <button class="pk-clear" id="pk-clear" type="button" hidden>Clear my list</button>
+
+    <div class="pk-opts">
+      <label class="pk-check"><input type="checkbox" id="pk-basics" checked> <span>Assume I have the basics</span></label>
+      <details class="pk-basics-list"><summary>What counts as the basics?</summary>
+        <ul id="pk-basics-chips"></ul>
+      </details>
+      <label class="pk-sel" for="pk-max">Show recipes missing up to
+        <select id="pk-max"><option value="1">1 thing</option><option value="2">2 things</option><option value="3" selected>3 things</option><option value="5">5 things</option></select>
+      </label>
+    </div>
+  </section>
+
+  <section class="pk-results" aria-live="polite" id="pk-results"></section>
+  <p class="pk-fine">Optional ingredients and garnishes are not counted as missing. Each recipe lists exact amounts.</p>
+</div>
+</main>
+
+<footer class="site-foot on-dark">
+  <div class="row"><div class="big">Cook something.</div>
+  <ul><li><a href="index.html">Home</a></li><li><a href="recipes.html#full_meals">Meals</a></li><li><a href="recipes.html#sides">Sides</a></li><li><a href="recipes.html#pizza">Pizza</a></li><li><a href="recipes.html#breakfast">Breakfast</a></li><li><a href="recipes.html#desserts">Desserts</a></li><li><a href="pantry-picker.html" aria-current="page">Pantry Picker</a></li><li><a href="standards.html">House rules</a></li></ul></div>
+  <small>&copy; 2026 Extra Extra Garlic. Not affiliated with any restaurant or brand named on this site.</small>
+</footer>
+<script src="js/pantry-data.js"></script>
+<script src="js/pantry.js"></script>
+<script src="js/pantry-ui.js"></script>
+</body>
+</html>
